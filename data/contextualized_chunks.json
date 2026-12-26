@@ -1,0 +1,1036 @@
+[
+    {
+        "text": "Q3 2024 Financial Results — ACME Corporation\n\nRevenue and Growth\nACME Corporation reported total revenue of $4.2 billion for Q3 2024, representing a 12% increase year-over-year. The cloud services division was the primary growth driver, contributing $2.1 billion, up 28% from the same period last year. Hardware sales remained flat at $1.4 billion, while consulting services brought in $700 million, a 5% decline attributed to reduced enterprise spending.",
+        "context": "This chunk is from ACME Corporation’s Q3 2024 Financial Results report. It covers the “Revenue and Growth” section, detailing total revenue of $4.2 billion (12% YoY increase), cloud services revenue of $2.1 billion (up 28%), flat hardware sales of $1.4 billion, and consulting services revenue of $700 million (down 5%).",
+        "retrieval_text": "This chunk is from ACME Corporation’s Q3 2024 Financial Results report. It covers the “Revenue and Growth” section, detailing total revenue of $4.2 billion (12% YoY increase), cloud services revenue of $2.1 billion (up 28%), flat hardware sales of $1.4 billion, and consulting services revenue of $700 million (down 5%).\n\nQ3 2024 Financial Results — ACME Corporation\n\nRevenue and Growth\nACME Corporation reported total revenue of $4.2 billion for Q3 2024, representing a 12% increase year-over-year. The cloud services division was the primary growth driver, contributing $2.1 billion, up 28% from the same period last year. Hardware sales remained flat at $1.4 billion, while consulting services brought in $700 million, a 5% decline attributed to reduced enterprise spending.",
+        "metadata": {
+            "title": "Company Q3 2024 Report",
+            "source": "q3_report.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Employee Growth\nThe company added 1,847 new employees during Q3, bringing total headcount to 34,500. Engineering teams grew by 1,200, with significant hiring in the AI and machine learning divisions. The company opened new offices in Austin, Texas and Bangalore, India to accommodate growth.",
+        "context": "Context: This excerpt is from ACME Corporation’s Q3 2024 Financial Results report. It details the company’s employee growth, noting 1,847 new hires that raised total headcount to 34,500, a 1,200‑person increase in engineering (especially AI/ML), and the opening of new offices in Austin, Texas and Bangalore, India.",
+        "retrieval_text": "Context: This excerpt is from ACME Corporation’s Q3 2024 Financial Results report. It details the company’s employee growth, noting 1,847 new hires that raised total headcount to 34,500, a 1,200‑person increase in engineering (especially AI/ML), and the opening of new offices in Austin, Texas and Bangalore, India.\n\nEmployee Growth\nThe company added 1,847 new employees during Q3, bringing total headcount to 34,500. Engineering teams grew by 1,200, with significant hiring in the AI and machine learning divisions. The company opened new offices in Austin, Texas and Bangalore, India to accommodate growth.",
+        "metadata": {
+            "title": "Company Q3 2024 Report",
+            "source": "q3_report.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Product Launches\nACME launched three major products in Q3: CloudSync Pro (enterprise file synchronization), ACME Shield (zero-trust security platform), and DataFlow 2.0 (real-time analytics engine). CloudSync Pro achieved 50,000 enterprise customers within its first month. ACME Shield received FedRAMP authorization, opening government sector opportunities.",
+        "context": "Document: “Q3 2024 Financial Results – ACME Corporation.”  \nTopic: Product launches in Q3 2024.  \nKey entities: CloudSync Pro (enterprise file sync), ACME Shield (zero‑trust security platform), DataFlow 2.0 (real‑time analytics engine).  \nHighlights: CloudSync Pro gained 50,000 enterprise customers in its first month; ACME Shield earned FedRAMP authorization, opening government opportunities.",
+        "retrieval_text": "Document: “Q3 2024 Financial Results – ACME Corporation.”  \nTopic: Product launches in Q3 2024.  \nKey entities: CloudSync Pro (enterprise file sync), ACME Shield (zero‑trust security platform), DataFlow 2.0 (real‑time analytics engine).  \nHighlights: CloudSync Pro gained 50,000 enterprise customers in its first month; ACME Shield earned FedRAMP authorization, opening government opportunities.\n\nProduct Launches\nACME launched three major products in Q3: CloudSync Pro (enterprise file synchronization), ACME Shield (zero-trust security platform), and DataFlow 2.0 (real-time analytics engine). CloudSync Pro achieved 50,000 enterprise customers within its first month. ACME Shield received FedRAMP authorization, opening government sector opportunities.",
+        "metadata": {
+            "title": "Company Q3 2024 Report",
+            "source": "q3_report.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Challenges and Risks\nSupply chain constraints continued to impact hardware margins, with gross margin declining to 34% from 38% in Q2. The company faces increasing competition in the cloud services market from major players. Additionally, regulatory scrutiny in the EU around data privacy may impact expansion plans.",
+        "context": "Q3 2024 Financial Results – ACME Corporation, “Challenges and Risks” section. Discusses supply‑chain constraints cutting hardware gross margin to 34% (down from 38% in Q2), rising competition in cloud services, and EU data‑privacy regulatory scrutiny that could affect expansion plans.",
+        "retrieval_text": "Q3 2024 Financial Results – ACME Corporation, “Challenges and Risks” section. Discusses supply‑chain constraints cutting hardware gross margin to 34% (down from 38% in Q2), rising competition in cloud services, and EU data‑privacy regulatory scrutiny that could affect expansion plans.\n\nChallenges and Risks\nSupply chain constraints continued to impact hardware margins, with gross margin declining to 34% from 38% in Q2. The company faces increasing competition in the cloud services market from major players. Additionally, regulatory scrutiny in the EU around data privacy may impact expansion plans.",
+        "metadata": {
+            "title": "Company Q3 2024 Report",
+            "source": "q3_report.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Outlook\nManagement expects Q4 revenue of $4.5-4.7 billion, with continued strong growth in cloud services offsetting hardware softness. The company plans to invest $800 million in R&D during Q4, with a focus on AI capabilities.",
+        "context": "Outlook section of ACME Corporation’s Q3 2024 Financial Results, detailing management’s Q4 revenue forecast of $4.5‑$4.7 billion and a planned $800 million R&D investment focused on AI capabilities.",
+        "retrieval_text": "Outlook section of ACME Corporation’s Q3 2024 Financial Results, detailing management’s Q4 revenue forecast of $4.5‑$4.7 billion and a planned $800 million R&D investment focused on AI capabilities.\n\nOutlook\nManagement expects Q4 revenue of $4.5-4.7 billion, with continued strong growth in cloud services offsetting hardware softness. The company plans to invest $800 million in R&D during Q4, with a focus on AI capabilities.",
+        "metadata": {
+            "title": "Company Q3 2024 Report",
+            "source": "q3_report.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Remote Work Policy — ACME Corporation Employee Handbook, Section 4.3\n\nEligibility\nAll full-time employees who have completed their 90-day probationary period are eligible for remote work arrangements. Contractors and part-time employees must receive written approval from their department head. Employees in customer-facing roles requiring physical presence (retail, field service) are exempt from this policy.",
+        "context": "Remote Work Policy — ACME Corporation Employee Handbook, Section 4.3.  \nEligibility criteria for remote work: full‑time employees who have completed a 90‑day probationary period are eligible; contractors and part‑time employees need written approval from their department head; customer‑facing roles (retail, field service) are exempt.",
+        "retrieval_text": "Remote Work Policy — ACME Corporation Employee Handbook, Section 4.3.  \nEligibility criteria for remote work: full‑time employees who have completed a 90‑day probationary period are eligible; contractors and part‑time employees need written approval from their department head; customer‑facing roles (retail, field service) are exempt.\n\nRemote Work Policy — ACME Corporation Employee Handbook, Section 4.3\n\nEligibility\nAll full-time employees who have completed their 90-day probationary period are eligible for remote work arrangements. Contractors and part-time employees must receive written approval from their department head. Employees in customer-facing roles requiring physical presence (retail, field service) are exempt from this policy.",
+        "metadata": {
+            "title": "Employee Handbook — Remote Work Policy",
+            "source": "handbook_remote.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Work Schedule\nRemote employees must maintain core hours of 10:00 AM to 3:00 PM in their designated time zone. Outside of core hours, employees may structure their work schedule flexibly, provided they complete their standard 40-hour work week. All meetings during core hours are mandatory unless pre-approved absence is granted.",
+        "context": "Remote Work Policy — ACME Corporation Employee Handbook, Section 4.3.  \nTopic: Work schedule requirements for remote employees, including core hours (10:00 AM–3:00 PM), flexible scheduling outside core hours, 40‑hour work week, and mandatory meetings during core hours unless pre‑approved.",
+        "retrieval_text": "Remote Work Policy — ACME Corporation Employee Handbook, Section 4.3.  \nTopic: Work schedule requirements for remote employees, including core hours (10:00 AM–3:00 PM), flexible scheduling outside core hours, 40‑hour work week, and mandatory meetings during core hours unless pre‑approved.\n\nWork Schedule\nRemote employees must maintain core hours of 10:00 AM to 3:00 PM in their designated time zone. Outside of core hours, employees may structure their work schedule flexibly, provided they complete their standard 40-hour work week. All meetings during core hours are mandatory unless pre-approved absence is granted.",
+        "metadata": {
+            "title": "Employee Handbook — Remote Work Policy",
+            "source": "handbook_remote.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Equipment and Expenses\nThe company provides a one-time home office stipend of $1,500 for new remote workers. This covers desk, chair, and peripherals. IT will provide a company laptop and monitor. Internet expenses are reimbursed up to $75 per month with receipt submission through the expense portal.",
+        "context": "Remote Work Policy — ACME Corporation Employee Handbook, Section 4.3 (Equipment and Expenses). This section outlines the company’s support for new remote workers, including a one‑time $1,500 home‑office stipend for desk, chair, and peripherals, provision of a company laptop and monitor by IT, and a monthly $75 reimbursement cap for internet expenses submitted via the expense portal.",
+        "retrieval_text": "Remote Work Policy — ACME Corporation Employee Handbook, Section 4.3 (Equipment and Expenses). This section outlines the company’s support for new remote workers, including a one‑time $1,500 home‑office stipend for desk, chair, and peripherals, provision of a company laptop and monitor by IT, and a monthly $75 reimbursement cap for internet expenses submitted via the expense portal.\n\nEquipment and Expenses\nThe company provides a one-time home office stipend of $1,500 for new remote workers. This covers desk, chair, and peripherals. IT will provide a company laptop and monitor. Internet expenses are reimbursed up to $75 per month with receipt submission through the expense portal.",
+        "metadata": {
+            "title": "Employee Handbook — Remote Work Policy",
+            "source": "handbook_remote.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Performance and Accountability\nRemote employees are evaluated using the same performance metrics as in-office staff. Managers conduct weekly 1:1 check-ins and quarterly performance reviews. Employees who fail to meet performance expectations may be required to return to in-office work.",
+        "context": "Performance and Accountability – ACME Corporation Employee Handbook, Remote Work Policy (Section 4.3). This section explains how remote employees are evaluated using the same metrics as in‑office staff, with weekly 1:1 check‑ins, quarterly performance reviews, and the possibility of returning to the office if performance expectations are not met.",
+        "retrieval_text": "Performance and Accountability – ACME Corporation Employee Handbook, Remote Work Policy (Section 4.3). This section explains how remote employees are evaluated using the same metrics as in‑office staff, with weekly 1:1 check‑ins, quarterly performance reviews, and the possibility of returning to the office if performance expectations are not met.\n\nPerformance and Accountability\nRemote employees are evaluated using the same performance metrics as in-office staff. Managers conduct weekly 1:1 check-ins and quarterly performance reviews. Employees who fail to meet performance expectations may be required to return to in-office work.",
+        "metadata": {
+            "title": "Employee Handbook — Remote Work Policy",
+            "source": "handbook_remote.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Security Requirements\nAll remote workers must use the company VPN for accessing internal systems. Two-factor authentication is mandatory. Work must be performed from a private, secure location — public wifi networks are prohibited for accessing company systems without VPN protection.",
+        "context": "Remote Work Policy — ACME Corporation Employee Handbook, Section 4.3.  \nTopic: Security requirements for remote employees, covering VPN use, mandatory two‑factor authentication, and the prohibition of public Wi‑Fi for accessing company systems.",
+        "retrieval_text": "Remote Work Policy — ACME Corporation Employee Handbook, Section 4.3.  \nTopic: Security requirements for remote employees, covering VPN use, mandatory two‑factor authentication, and the prohibition of public Wi‑Fi for accessing company systems.\n\nSecurity Requirements\nAll remote workers must use the company VPN for accessing internal systems. Two-factor authentication is mandatory. Work must be performed from a private, secure location — public wifi networks are prohibited for accessing company systems without VPN protection.",
+        "metadata": {
+            "title": "Employee Handbook — Remote Work Policy",
+            "source": "handbook_remote.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Authentication System Architecture — Engineering Wiki\n\nOverview\nACME's authentication system uses a microservices architecture with three core components: AuthGateway (the entry point), TokenService (JWT issuance and validation), and IdentityProvider (user credential management). The system handles approximately 2.3 million authentication requests per day.",
+        "context": "Authentication System Architecture — Engineering Wiki  \nOverview of ACME’s authentication system: a microservices architecture with three core components—AuthGateway, TokenService, and IdentityProvider—handling ~2.3 million authentication requests per day.",
+        "retrieval_text": "Authentication System Architecture — Engineering Wiki  \nOverview of ACME’s authentication system: a microservices architecture with three core components—AuthGateway, TokenService, and IdentityProvider—handling ~2.3 million authentication requests per day.\n\nAuthentication System Architecture — Engineering Wiki\n\nOverview\nACME's authentication system uses a microservices architecture with three core components: AuthGateway (the entry point), TokenService (JWT issuance and validation), and IdentityProvider (user credential management). The system handles approximately 2.3 million authentication requests per day.",
+        "metadata": {
+            "title": "Engineering Wiki — Authentication System",
+            "source": "wiki_auth.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "AuthGateway\nThe AuthGateway is a Node.js service running on Kubernetes. It receives all authentication requests, performs initial rate limiting (100 requests per minute per IP), and routes to the appropriate authentication flow. Supported flows include: password-based login, OAuth 2.0 (Google, GitHub, Microsoft), SAML for enterprise SSO, and magic link email authentication.",
+        "context": "Authentication System Architecture — Engineering Wiki  \nAuthGateway component: a Node.js service on Kubernetes that receives all authentication requests, applies rate limiting (100 requests per minute per IP), and routes to password‑based login, OAuth 2.0 (Google, GitHub, Microsoft), SAML for enterprise SSO, and magic link email authentication.",
+        "retrieval_text": "Authentication System Architecture — Engineering Wiki  \nAuthGateway component: a Node.js service on Kubernetes that receives all authentication requests, applies rate limiting (100 requests per minute per IP), and routes to password‑based login, OAuth 2.0 (Google, GitHub, Microsoft), SAML for enterprise SSO, and magic link email authentication.\n\nAuthGateway\nThe AuthGateway is a Node.js service running on Kubernetes. It receives all authentication requests, performs initial rate limiting (100 requests per minute per IP), and routes to the appropriate authentication flow. Supported flows include: password-based login, OAuth 2.0 (Google, GitHub, Microsoft), SAML for enterprise SSO, and magic link email authentication.",
+        "metadata": {
+            "title": "Engineering Wiki — Authentication System",
+            "source": "wiki_auth.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "TokenService\nTokenService issues JWTs with a 15-minute access token lifetime and 7-day refresh token lifetime. Tokens are signed using RS256 with rotating keys (rotated every 30 days). The service maintains a token blacklist in Redis for immediate revocation. Token refresh requires presenting a valid refresh token and passes through fraud detection checks.",
+        "context": "Authentication System Architecture — Engineering Wiki  \nTokenService component: responsible for issuing JWTs (15‑minute access token, 7‑day refresh token), signing with RS256 and rotating keys every 30 days, maintaining a Redis‑based blacklist for immediate revocation, and requiring a valid refresh token that passes fraud detection checks.",
+        "retrieval_text": "Authentication System Architecture — Engineering Wiki  \nTokenService component: responsible for issuing JWTs (15‑minute access token, 7‑day refresh token), signing with RS256 and rotating keys every 30 days, maintaining a Redis‑based blacklist for immediate revocation, and requiring a valid refresh token that passes fraud detection checks.\n\nTokenService\nTokenService issues JWTs with a 15-minute access token lifetime and 7-day refresh token lifetime. Tokens are signed using RS256 with rotating keys (rotated every 30 days). The service maintains a token blacklist in Redis for immediate revocation. Token refresh requires presenting a valid refresh token and passes through fraud detection checks.",
+        "metadata": {
+            "title": "Engineering Wiki — Authentication System",
+            "source": "wiki_auth.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "IdentityProvider\nThe IdentityProvider stores user credentials in PostgreSQL with bcrypt hashing (cost factor 12). It supports MFA via TOTP (Google Authenticator) and WebAuthn (hardware keys). Password requirements: minimum 12 characters, at least one uppercase, one number, one special character. Account lockout occurs after 5 failed attempts with a 30-minute cooldown.",
+        "context": "Document: Authentication System Architecture — Engineering Wiki  \nSection: IdentityProvider  \nTopic: Credential storage and security policies – PostgreSQL with bcrypt (cost 12), MFA via TOTP and WebAuthn, password requirements (≥12 chars, uppercase, number, special), and account lockout after 5 failed attempts with a 30‑minute cooldown.",
+        "retrieval_text": "Document: Authentication System Architecture — Engineering Wiki  \nSection: IdentityProvider  \nTopic: Credential storage and security policies – PostgreSQL with bcrypt (cost 12), MFA via TOTP and WebAuthn, password requirements (≥12 chars, uppercase, number, special), and account lockout after 5 failed attempts with a 30‑minute cooldown.\n\nIdentityProvider\nThe IdentityProvider stores user credentials in PostgreSQL with bcrypt hashing (cost factor 12). It supports MFA via TOTP (Google Authenticator) and WebAuthn (hardware keys). Password requirements: minimum 12 characters, at least one uppercase, one number, one special character. Account lockout occurs after 5 failed attempts with a 30-minute cooldown.",
+        "metadata": {
+            "title": "Engineering Wiki — Authentication System",
+            "source": "wiki_auth.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Known Issues\n- Token blacklist in Redis is not replicated across regions (tracked in JIRA AUTH-2847). Revoked tokens may remain valid for up to 60 seconds in non-primary regions.\n- SAML integration with Okta has intermittent timeout issues during peak hours (AUTH-3021).\n- The magic link flow does not enforce rate limiting separately from password-based login, allowing potential abuse (AUTH-3156).",
+        "context": "Authentication System Architecture — Engineering Wiki  \nKnown Issues section: highlights three current problems – Redis token‑blacklist replication (JIRA AUTH‑2847), Okta SAML timeout during peak hours (JIRA AUTH‑3021), and lack of separate rate limiting for the magic‑link flow (JIRA AUTH‑3156).",
+        "retrieval_text": "Authentication System Architecture — Engineering Wiki  \nKnown Issues section: highlights three current problems – Redis token‑blacklist replication (JIRA AUTH‑2847), Okta SAML timeout during peak hours (JIRA AUTH‑3021), and lack of separate rate limiting for the magic‑link flow (JIRA AUTH‑3156).\n\nKnown Issues\n- Token blacklist in Redis is not replicated across regions (tracked in JIRA AUTH-2847). Revoked tokens may remain valid for up to 60 seconds in non-primary regions.\n- SAML integration with Okta has intermittent timeout issues during peak hours (AUTH-3021).\n- The magic link flow does not enforce rate limiting separately from password-based login, allowing potential abuse (AUTH-3156).",
+        "metadata": {
+            "title": "Engineering Wiki — Authentication System",
+            "source": "wiki_auth.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Recent Changes\n- 2024-09-15: Migrated from HS256 to RS256 token signing\n- 2024-08-20: Added WebAuthn support for hardware key MFA\n- 2024-07-01: Increased bcrypt cost factor from 10 to 12",
+        "context": "Authentication System Architecture — Engineering Wiki: Recent Changes section detailing updates on 2024‑09‑15 (HS256 → RS256 token signing), 2024‑08‑20 (WebAuthn hardware key MFA added), and 2024‑07‑01 (bcrypt cost factor raised from 10 to 12).",
+        "retrieval_text": "Authentication System Architecture — Engineering Wiki: Recent Changes section detailing updates on 2024‑09‑15 (HS256 → RS256 token signing), 2024‑08‑20 (WebAuthn hardware key MFA added), and 2024‑07‑01 (bcrypt cost factor raised from 10 to 12).\n\nRecent Changes\n- 2024-09-15: Migrated from HS256 to RS256 token signing\n- 2024-08-20: Added WebAuthn support for hardware key MFA\n- 2024-07-01: Increased bcrypt cost factor from 10 to 12",
+        "metadata": {
+            "title": "Engineering Wiki — Authentication System",
+            "source": "wiki_auth.pdf",
+            "chunk_index": 5,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Deployment Process — Engineering Wiki\n\nOverview\nACME uses a continuous deployment pipeline managed through GitHub Actions and ArgoCD. All services deploy to Kubernetes clusters across three regions: us-east-1, eu-west-1, and ap-southeast-1. Deployments follow a canary release pattern with automated rollback.",
+        "context": "Deployment Process — Engineering Wiki  \nOverview of ACME’s continuous deployment pipeline: uses GitHub Actions and ArgoCD to build and deploy Docker images to Kubernetes clusters in us‑east‑1, eu‑west‑1, and ap‑southeast‑1, following a canary release pattern with automated rollback.",
+        "retrieval_text": "Deployment Process — Engineering Wiki  \nOverview of ACME’s continuous deployment pipeline: uses GitHub Actions and ArgoCD to build and deploy Docker images to Kubernetes clusters in us‑east‑1, eu‑west‑1, and ap‑southeast‑1, following a canary release pattern with automated rollback.\n\nDeployment Process — Engineering Wiki\n\nOverview\nACME uses a continuous deployment pipeline managed through GitHub Actions and ArgoCD. All services deploy to Kubernetes clusters across three regions: us-east-1, eu-west-1, and ap-southeast-1. Deployments follow a canary release pattern with automated rollback.",
+        "metadata": {
+            "title": "Engineering Wiki — Deployment Process",
+            "source": "wiki_deploy.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Pipeline Stages\n1. PR Merge: Code merged to main triggers the pipeline\n2. Build: Docker image built, tagged with git SHA\n3. Test: Unit tests, integration tests, and security scanning (Snyk)\n4. Stage: Deployed to staging environment for 30 minutes of automated end-to-end tests\n5. Canary: 5% of production traffic routed to new version\n6. Monitor: 15-minute observation window checking error rates, latency, and resource usage\n7. Rollout: Gradual increase to 25%, 50%, 100% over 45 minutes",
+        "context": "Deployment Process — Engineering Wiki, “Pipeline Stages” section: outlines ACME’s continuous deployment pipeline steps—PR merge triggers, Docker build with git SHA, unit/integration tests plus Snyk scanning, 30‑minute staging tests, 5% canary traffic, 15‑minute monitoring, and gradual rollout to 100% over 45 minutes.",
+        "retrieval_text": "Deployment Process — Engineering Wiki, “Pipeline Stages” section: outlines ACME’s continuous deployment pipeline steps—PR merge triggers, Docker build with git SHA, unit/integration tests plus Snyk scanning, 30‑minute staging tests, 5% canary traffic, 15‑minute monitoring, and gradual rollout to 100% over 45 minutes.\n\nPipeline Stages\n1. PR Merge: Code merged to main triggers the pipeline\n2. Build: Docker image built, tagged with git SHA\n3. Test: Unit tests, integration tests, and security scanning (Snyk)\n4. Stage: Deployed to staging environment for 30 minutes of automated end-to-end tests\n5. Canary: 5% of production traffic routed to new version\n6. Monitor: 15-minute observation window checking error rates, latency, and resource usage\n7. Rollout: Gradual increase to 25%, 50%, 100% over 45 minutes",
+        "metadata": {
+            "title": "Engineering Wiki — Deployment Process",
+            "source": "wiki_deploy.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "7. Rollout: Gradual increase to 25%, 50%, 100% over 45 minutes\n8. Verify: Post-deployment smoke tests",
+        "context": "Deployment Process — Engineering Wiki: final stages of the continuous deployment pipeline, detailing the “Rollout” step where traffic is incrementally increased to 25%, 50%, and 100% over a 45‑minute window, followed by the “Verify” step that executes post‑deployment smoke tests.",
+        "retrieval_text": "Deployment Process — Engineering Wiki: final stages of the continuous deployment pipeline, detailing the “Rollout” step where traffic is incrementally increased to 25%, 50%, and 100% over a 45‑minute window, followed by the “Verify” step that executes post‑deployment smoke tests.\n\n7. Rollout: Gradual increase to 25%, 50%, 100% over 45 minutes\n8. Verify: Post-deployment smoke tests",
+        "metadata": {
+            "title": "Engineering Wiki — Deployment Process",
+            "source": "wiki_deploy.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Rollback\nAutomatic rollback triggers if: error rate exceeds 1% (baseline + 0.5%), p99 latency exceeds 500ms, or memory usage exceeds 80% of pod limits. Manual rollback can be initiated by any on-call engineer through the ArgoCD dashboard or via Slack command: /deploy rollback [service] [version].",
+        "context": "Deployment Process — Engineering Wiki: rollback policy. This section explains automatic rollback conditions—error rate >1% (baseline + 0.5%), p99 latency >500 ms, or memory usage >80% of pod limits—and how on‑call engineers can manually trigger a rollback via the ArgoCD dashboard or the Slack command `/deploy rollback [service] [version]`.",
+        "retrieval_text": "Deployment Process — Engineering Wiki: rollback policy. This section explains automatic rollback conditions—error rate >1% (baseline + 0.5%), p99 latency >500 ms, or memory usage >80% of pod limits—and how on‑call engineers can manually trigger a rollback via the ArgoCD dashboard or the Slack command `/deploy rollback [service] [version]`.\n\nRollback\nAutomatic rollback triggers if: error rate exceeds 1% (baseline + 0.5%), p99 latency exceeds 500ms, or memory usage exceeds 80% of pod limits. Manual rollback can be initiated by any on-call engineer through the ArgoCD dashboard or via Slack command: /deploy rollback [service] [version].",
+        "metadata": {
+            "title": "Engineering Wiki — Deployment Process",
+            "source": "wiki_deploy.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Hotfix Process\nFor critical production issues (P0/P1), engineers can bypass the staging environment. Hotfix PRs require approval from two senior engineers and the on-call lead. The canary phase is shortened to 5 minutes with heightened monitoring alerts.",
+        "context": "Deployment Process — Engineering Wiki: Hotfix Process for critical production issues (P0/P1). Engineers may bypass staging, requiring approval from two senior engineers and the on‑call lead, with a shortened 5‑minute canary phase and heightened monitoring alerts.",
+        "retrieval_text": "Deployment Process — Engineering Wiki: Hotfix Process for critical production issues (P0/P1). Engineers may bypass staging, requiring approval from two senior engineers and the on‑call lead, with a shortened 5‑minute canary phase and heightened monitoring alerts.\n\nHotfix Process\nFor critical production issues (P0/P1), engineers can bypass the staging environment. Hotfix PRs require approval from two senior engineers and the on-call lead. The canary phase is shortened to 5 minutes with heightened monitoring alerts.",
+        "metadata": {
+            "title": "Engineering Wiki — Deployment Process",
+            "source": "wiki_deploy.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Freeze Periods\nCode freezes are enforced during: major product launches (48 hours before and 24 hours after), Black Friday / Cyber Monday week, and end-of-quarter financial reporting periods. Emergency hotfixes are exempt from freezes with VP-level approval.",
+        "context": "Deployment Process — Engineering Wiki: This chunk explains the code freeze schedule, detailing that freezes occur 48 hours before and after major product launches, during Black Friday/Cyber Monday week, and at the end of each quarter’s financial reporting period. It also notes that emergency hotfixes are exempt from these freezes, requiring VP-level approval.",
+        "retrieval_text": "Deployment Process — Engineering Wiki: This chunk explains the code freeze schedule, detailing that freezes occur 48 hours before and after major product launches, during Black Friday/Cyber Monday week, and at the end of each quarter’s financial reporting period. It also notes that emergency hotfixes are exempt from these freezes, requiring VP-level approval.\n\nFreeze Periods\nCode freezes are enforced during: major product launches (48 hours before and 24 hours after), Black Friday / Cyber Monday week, and end-of-quarter financial reporting periods. Emergency hotfixes are exempt from freezes with VP-level approval.",
+        "metadata": {
+            "title": "Engineering Wiki — Deployment Process",
+            "source": "wiki_deploy.pdf",
+            "chunk_index": 5,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Board Meeting Minutes — AI Strategy Discussion, October 2024\n\nAttendees: CEO, CTO, CFO, VP Engineering, VP Product, Board Members",
+        "context": "Board Meeting Minutes — AI Strategy Discussion, October 2024.  \nThis header identifies the meeting’s purpose (discussion of ACME’s AI strategy) and lists the attendees: CEO, CTO, CFO, VP Engineering, VP Product, and Board Members.",
+        "retrieval_text": "Board Meeting Minutes — AI Strategy Discussion, October 2024.  \nThis header identifies the meeting’s purpose (discussion of ACME’s AI strategy) and lists the attendees: CEO, CTO, CFO, VP Engineering, VP Product, and Board Members.\n\nBoard Meeting Minutes — AI Strategy Discussion, October 2024\n\nAttendees: CEO, CTO, CFO, VP Engineering, VP Product, Board Members",
+        "metadata": {
+            "title": "Board Meeting Notes — AI Strategy",
+            "source": "board_ai_strategy.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Attendees: CEO, CTO, CFO, VP Engineering, VP Product, Board Members\n\nAI Investment Overview\nThe CTO presented ACME's AI strategy for 2025, requesting a $500 million investment over 18 months. The proposal includes: $200M for AI infrastructure (GPU clusters, training pipelines), $150M for AI product development (embedding AI features across the product suite), $100M for AI talent acquisition (target: 500 ML engineers), and $50M for strategic AI partnerships and acquisitions.",
+        "context": "Board Meeting Minutes — AI Strategy Discussion, October 2024  \nThis excerpt covers the attendees list and the AI Investment Overview section, where the CTO proposes a $500 million investment for ACME’s 2025 AI strategy, detailing allocations of $200 M for infrastructure, $150 M for product development, $100 M for talent acquisition, and $50 M for partnerships/acquisitions.",
+        "retrieval_text": "Board Meeting Minutes — AI Strategy Discussion, October 2024  \nThis excerpt covers the attendees list and the AI Investment Overview section, where the CTO proposes a $500 million investment for ACME’s 2025 AI strategy, detailing allocations of $200 M for infrastructure, $150 M for product development, $100 M for talent acquisition, and $50 M for partnerships/acquisitions.\n\nAttendees: CEO, CTO, CFO, VP Engineering, VP Product, Board Members\n\nAI Investment Overview\nThe CTO presented ACME's AI strategy for 2025, requesting a $500 million investment over 18 months. The proposal includes: $200M for AI infrastructure (GPU clusters, training pipelines), $150M for AI product development (embedding AI features across the product suite), $100M for AI talent acquisition (target: 500 ML engineers), and $50M for strategic AI partnerships and acquisitions.",
+        "metadata": {
+            "title": "Board Meeting Notes — AI Strategy",
+            "source": "board_ai_strategy.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Current AI Capabilities\nACME currently uses AI in three areas: CloudSync Pro's intelligent file categorization (using fine-tuned BERT models), customer support chatbot handling 40% of tier-1 tickets, and DataFlow 2.0's anomaly detection engine. The CTO noted these are 'point solutions' and the company needs a platform approach.",
+        "context": "Board Meeting Minutes — AI Strategy Discussion, October 2024  \nSection: Current AI Capabilities  \nTopic: ACME’s existing AI deployments – CloudSync Pro’s BERT‑based file categorization, a customer‑support chatbot handling 40 % of tier‑1 tickets, and DataFlow 2.0’s anomaly‑detection engine – and the CTO’s observation that these are point solutions requiring a platform‑wide approach.",
+        "retrieval_text": "Board Meeting Minutes — AI Strategy Discussion, October 2024  \nSection: Current AI Capabilities  \nTopic: ACME’s existing AI deployments – CloudSync Pro’s BERT‑based file categorization, a customer‑support chatbot handling 40 % of tier‑1 tickets, and DataFlow 2.0’s anomaly‑detection engine – and the CTO’s observation that these are point solutions requiring a platform‑wide approach.\n\nCurrent AI Capabilities\nACME currently uses AI in three areas: CloudSync Pro's intelligent file categorization (using fine-tuned BERT models), customer support chatbot handling 40% of tier-1 tickets, and DataFlow 2.0's anomaly detection engine. The CTO noted these are 'point solutions' and the company needs a platform approach.",
+        "metadata": {
+            "title": "Board Meeting Notes — AI Strategy",
+            "source": "board_ai_strategy.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Competitive Analysis\nThe board discussed competitor moves: TechCorp launched an AI assistant integrated across their entire suite. GlobalSoft acquired an AI startup for $2B. CloudFirst announced AI-powered security features similar to ACME Shield's roadmap. The consensus was that ACME risks falling behind without aggressive investment.",
+        "context": "Board Meeting Minutes — AI Strategy Discussion, October 2024.  \nCompetitive Analysis section: discusses competitor AI initiatives—TechCorp’s AI assistant, GlobalSoft’s $2 B acquisition of an AI startup, and CloudFirst’s AI‑powered security features—highlighting ACME’s risk of falling behind without aggressive investment.",
+        "retrieval_text": "Board Meeting Minutes — AI Strategy Discussion, October 2024.  \nCompetitive Analysis section: discusses competitor AI initiatives—TechCorp’s AI assistant, GlobalSoft’s $2 B acquisition of an AI startup, and CloudFirst’s AI‑powered security features—highlighting ACME’s risk of falling behind without aggressive investment.\n\nCompetitive Analysis\nThe board discussed competitor moves: TechCorp launched an AI assistant integrated across their entire suite. GlobalSoft acquired an AI startup for $2B. CloudFirst announced AI-powered security features similar to ACME Shield's roadmap. The consensus was that ACME risks falling behind without aggressive investment.",
+        "metadata": {
+            "title": "Board Meeting Notes — AI Strategy",
+            "source": "board_ai_strategy.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Board Discussion\nThe CFO raised concerns about the investment timeline, suggesting a phased approach with $300M in year one and $200M in year two, contingent on year-one milestones. Board Member Dr. Sarah Chen emphasized the need for responsible AI development, recommending an AI ethics board and third-party audits. Board Member James Wright questioned whether building in-house was more cost-effective than partnering with foundation model providers like OpenAI or Anthropic.",
+        "context": "Board Meeting Minutes — AI Strategy Discussion, October 2024  \nSection: Board Discussion  \nTopic: CFO’s phased $500 M AI investment proposal ($300 M year 1, $200 M year 2), Dr. Sarah Chen’s call for an AI Ethics Advisory Board and third‑party audits, and James Wright’s question on in‑house versus partnering with foundation model providers (OpenAI, Anthropic).",
+        "retrieval_text": "Board Meeting Minutes — AI Strategy Discussion, October 2024  \nSection: Board Discussion  \nTopic: CFO’s phased $500 M AI investment proposal ($300 M year 1, $200 M year 2), Dr. Sarah Chen’s call for an AI Ethics Advisory Board and third‑party audits, and James Wright’s question on in‑house versus partnering with foundation model providers (OpenAI, Anthropic).\n\nBoard Discussion\nThe CFO raised concerns about the investment timeline, suggesting a phased approach with $300M in year one and $200M in year two, contingent on year-one milestones. Board Member Dr. Sarah Chen emphasized the need for responsible AI development, recommending an AI ethics board and third-party audits. Board Member James Wright questioned whether building in-house was more cost-effective than partnering with foundation model providers like OpenAI or Anthropic.",
+        "metadata": {
+            "title": "Board Meeting Notes — AI Strategy",
+            "source": "board_ai_strategy.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Resolution\nThe board approved a phased $500M AI investment with quarterly milestone reviews. An AI Ethics Advisory Board will be established within 60 days. The CTO will present a detailed technical roadmap at the December meeting.",
+        "context": "Board Meeting Minutes — AI Strategy Discussion, October 2024  \nResolution section: approval of a phased $500 million AI investment with quarterly milestone reviews, establishment of an AI Ethics Advisory Board within 60 days, and a commitment that the CTO will present a detailed technical roadmap at the December meeting.",
+        "retrieval_text": "Board Meeting Minutes — AI Strategy Discussion, October 2024  \nResolution section: approval of a phased $500 million AI investment with quarterly milestone reviews, establishment of an AI Ethics Advisory Board within 60 days, and a commitment that the CTO will present a detailed technical roadmap at the December meeting.\n\nResolution\nThe board approved a phased $500M AI investment with quarterly milestone reviews. An AI Ethics Advisory Board will be established within 60 days. The CTO will present a detailed technical roadmap at the December meeting.",
+        "metadata": {
+            "title": "Board Meeting Notes — AI Strategy",
+            "source": "board_ai_strategy.pdf",
+            "chunk_index": 5,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Logging and Monitoring Standards — Engineering Wiki\n\nOverview\nAll ACME services must emit structured logs in JSON format to the centralized logging platform (Datadog). Logs are retained for 90 days in hot storage and 1 year in cold storage. Each service must implement health check endpoints at /healthz and /readyz.",
+        "context": "Logging and Monitoring Standards — Engineering Wiki  \nOverview section: outlines ACME services’ logging requirements—structured JSON logs sent to Datadog, 90‑day hot and 1‑year cold retention, and mandatory health‑check endpoints at /healthz and /readyz.",
+        "retrieval_text": "Logging and Monitoring Standards — Engineering Wiki  \nOverview section: outlines ACME services’ logging requirements—structured JSON logs sent to Datadog, 90‑day hot and 1‑year cold retention, and mandatory health‑check endpoints at /healthz and /readyz.\n\nLogging and Monitoring Standards — Engineering Wiki\n\nOverview\nAll ACME services must emit structured logs in JSON format to the centralized logging platform (Datadog). Logs are retained for 90 days in hot storage and 1 year in cold storage. Each service must implement health check endpoints at /healthz and /readyz.",
+        "metadata": {
+            "title": "Engineering Wiki — Logging and Monitoring",
+            "source": "wiki_logging.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Log Levels\n- ERROR: Unexpected failures requiring immediate attention\n- WARN: Degraded functionality that doesn't block users\n- INFO: Standard operational events (request received, job completed)\n- DEBUG: Detailed diagnostic information, disabled in production by default",
+        "context": "Logging and Monitoring Standards — Engineering Wiki  \nTopic: Log Levels – definitions and usage guidelines for ACME services.  \nKey entities: ERROR, WARN, INFO, DEBUG levels and their intended meaning.",
+        "retrieval_text": "Logging and Monitoring Standards — Engineering Wiki  \nTopic: Log Levels – definitions and usage guidelines for ACME services.  \nKey entities: ERROR, WARN, INFO, DEBUG levels and their intended meaning.\n\nLog Levels\n- ERROR: Unexpected failures requiring immediate attention\n- WARN: Degraded functionality that doesn't block users\n- INFO: Standard operational events (request received, job completed)\n- DEBUG: Detailed diagnostic information, disabled in production by default",
+        "metadata": {
+            "title": "Engineering Wiki — Logging and Monitoring",
+            "source": "wiki_logging.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Metrics and Alerting\nServices must expose Prometheus metrics on port 9090. Required metrics include: request_count, request_latency_seconds, error_rate, and active_connections. Alerts are configured in PagerDuty with escalation policies: P0 alerts page the on-call engineer immediately, P1 alerts page after 5 minutes if unacknowledged, P2 alerts create a Slack notification in #eng-alerts.",
+        "context": "Logging and Monitoring Standards — Engineering Wiki  \nSection: Metrics and Alerting  \nTopic: Prometheus metrics exposure on port 9090 (request_count, request_latency_seconds, error_rate, active_connections) and PagerDuty alert escalation policies (P0, P1, P2 with Slack #eng-alerts).",
+        "retrieval_text": "Logging and Monitoring Standards — Engineering Wiki  \nSection: Metrics and Alerting  \nTopic: Prometheus metrics exposure on port 9090 (request_count, request_latency_seconds, error_rate, active_connections) and PagerDuty alert escalation policies (P0, P1, P2 with Slack #eng-alerts).\n\nMetrics and Alerting\nServices must expose Prometheus metrics on port 9090. Required metrics include: request_count, request_latency_seconds, error_rate, and active_connections. Alerts are configured in PagerDuty with escalation policies: P0 alerts page the on-call engineer immediately, P1 alerts page after 5 minutes if unacknowledged, P2 alerts create a Slack notification in #eng-alerts.",
+        "metadata": {
+            "title": "Engineering Wiki — Logging and Monitoring",
+            "source": "wiki_logging.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Dashboards\nEach team maintains a service dashboard in Grafana showing the four golden signals: latency, traffic, errors, and saturation. Dashboards must be reviewed and updated quarterly. The SRE team provides dashboard templates for common service patterns.",
+        "context": "Logging and Monitoring Standards — Engineering Wiki  \nDashboards section: discusses how each team must maintain a Grafana dashboard that displays the four golden signals—latency, traffic, errors, and saturation—and that dashboards should be reviewed and updated quarterly. The SRE team provides templates for common service patterns.",
+        "retrieval_text": "Logging and Monitoring Standards — Engineering Wiki  \nDashboards section: discusses how each team must maintain a Grafana dashboard that displays the four golden signals—latency, traffic, errors, and saturation—and that dashboards should be reviewed and updated quarterly. The SRE team provides templates for common service patterns.\n\nDashboards\nEach team maintains a service dashboard in Grafana showing the four golden signals: latency, traffic, errors, and saturation. Dashboards must be reviewed and updated quarterly. The SRE team provides dashboard templates for common service patterns.",
+        "metadata": {
+            "title": "Engineering Wiki — Logging and Monitoring",
+            "source": "wiki_logging.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Incident Response\nWhen an alert fires, the on-call engineer has 15 minutes to acknowledge and 30 minutes to begin mitigation. All P0/P1 incidents require a post-mortem within 48 hours. Post-mortems are stored in Confluence under the Incident Reviews space. The blameless post-mortem format includes: timeline, impact assessment, root cause analysis, and action items with owners.",
+        "context": "Logging and Monitoring Standards — Engineering Wiki  \nIncident Response section: outlines on‑call response times (15 min to acknowledge, 30 min to start mitigation), 48‑hour post‑mortem requirement for P0/P1 incidents, storage of post‑mortems in Confluence’s Incident Reviews space, and the blameless post‑mortem format (timeline, impact assessment, root cause analysis, action items with owners).",
+        "retrieval_text": "Logging and Monitoring Standards — Engineering Wiki  \nIncident Response section: outlines on‑call response times (15 min to acknowledge, 30 min to start mitigation), 48‑hour post‑mortem requirement for P0/P1 incidents, storage of post‑mortems in Confluence’s Incident Reviews space, and the blameless post‑mortem format (timeline, impact assessment, root cause analysis, action items with owners).\n\nIncident Response\nWhen an alert fires, the on-call engineer has 15 minutes to acknowledge and 30 minutes to begin mitigation. All P0/P1 incidents require a post-mortem within 48 hours. Post-mortems are stored in Confluence under the Incident Reviews space. The blameless post-mortem format includes: timeline, impact assessment, root cause analysis, and action items with owners.",
+        "metadata": {
+            "title": "Engineering Wiki — Logging and Monitoring",
+            "source": "wiki_logging.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Audit Logging\nAll authentication events, permission changes, and data access events must be logged to the audit trail. Audit logs are immutable and retained for 7 years to comply with SOC 2 requirements. The audit logging service runs independently from application logging to ensure availability during outages.",
+        "context": "Logging and Monitoring Standards — Engineering Wiki  \nAudit logging policy: authentication, permission, and data‑access events must be recorded in an immutable audit trail, retained for 7 years to satisfy SOC 2, and handled by a separate audit‑logging service to remain available during application outages.",
+        "retrieval_text": "Logging and Monitoring Standards — Engineering Wiki  \nAudit logging policy: authentication, permission, and data‑access events must be recorded in an immutable audit trail, retained for 7 years to satisfy SOC 2, and handled by a separate audit‑logging service to remain available during application outages.\n\nAudit Logging\nAll authentication events, permission changes, and data access events must be logged to the audit trail. Audit logs are immutable and retained for 7 years to comply with SOC 2 requirements. The audit logging service runs independently from application logging to ensure availability during outages.",
+        "metadata": {
+            "title": "Engineering Wiki — Logging and Monitoring",
+            "source": "wiki_logging.pdf",
+            "chunk_index": 5,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Database Standards and Practices — Engineering Wiki\n\nSupported Databases\nACME's approved database technologies are: PostgreSQL 15+ for relational data, Redis 7+ for caching and session storage, MongoDB 6+ for document storage, and Amazon DynamoDB for high-throughput key-value workloads. Any new database technology requires Architecture Review Board approval.",
+        "context": "Document: “Database Standards and Practices — Engineering Wiki.”  \nTopic: Supported database technologies.  \nEntities: PostgreSQL 15+, Redis 7+, MongoDB 6+, Amazon DynamoDB.  \nNote: Any new database technology must receive Architecture Review Board approval.",
+        "retrieval_text": "Document: “Database Standards and Practices — Engineering Wiki.”  \nTopic: Supported database technologies.  \nEntities: PostgreSQL 15+, Redis 7+, MongoDB 6+, Amazon DynamoDB.  \nNote: Any new database technology must receive Architecture Review Board approval.\n\nDatabase Standards and Practices — Engineering Wiki\n\nSupported Databases\nACME's approved database technologies are: PostgreSQL 15+ for relational data, Redis 7+ for caching and session storage, MongoDB 6+ for document storage, and Amazon DynamoDB for high-throughput key-value workloads. Any new database technology requires Architecture Review Board approval.",
+        "metadata": {
+            "title": "Engineering Wiki — Database Standards",
+            "source": "wiki_database.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Schema Management\nAll schema changes must go through a migration process using Flyway. Migrations are versioned and applied automatically during deployment. Backward-incompatible changes (column drops, type changes) require a two-phase migration: first deploy code that handles both schemas, then apply the breaking change in a subsequent release. Schema changes must be reviewed by the database team before merging.",
+        "context": "Database Standards and Practices — Engineering Wiki  \nTopic: Schema Management – guidelines for applying database schema changes using Flyway, versioning migrations, handling backward‑incompatible changes with a two‑phase rollout, and requiring database team review before merging.",
+        "retrieval_text": "Database Standards and Practices — Engineering Wiki  \nTopic: Schema Management – guidelines for applying database schema changes using Flyway, versioning migrations, handling backward‑incompatible changes with a two‑phase rollout, and requiring database team review before merging.\n\nSchema Management\nAll schema changes must go through a migration process using Flyway. Migrations are versioned and applied automatically during deployment. Backward-incompatible changes (column drops, type changes) require a two-phase migration: first deploy code that handles both schemas, then apply the breaking change in a subsequent release. Schema changes must be reviewed by the database team before merging.",
+        "metadata": {
+            "title": "Engineering Wiki — Database Standards",
+            "source": "wiki_database.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Connection Pooling\nAll services must use PgBouncer for PostgreSQL connection pooling. Maximum connections per service are allocated based on traffic tier: Tier 1 (>10K RPM): 50 connections, Tier 2 (1K-10K RPM): 20 connections, Tier 3 (<1K RPM): 10 connections. Connection pool exhaustion triggers a P1 alert.",
+        "context": "Database Standards and Practices — Engineering Wiki: section on Connection Pooling. Discusses mandatory use of PgBouncer for PostgreSQL, connection limits per traffic tier (Tier 1 >10K RPM: 50, Tier 2 1K‑10K RPM: 20, Tier 3 <1K RPM: 10), and that pool exhaustion triggers a P1 alert.",
+        "retrieval_text": "Database Standards and Practices — Engineering Wiki: section on Connection Pooling. Discusses mandatory use of PgBouncer for PostgreSQL, connection limits per traffic tier (Tier 1 >10K RPM: 50, Tier 2 1K‑10K RPM: 20, Tier 3 <1K RPM: 10), and that pool exhaustion triggers a P1 alert.\n\nConnection Pooling\nAll services must use PgBouncer for PostgreSQL connection pooling. Maximum connections per service are allocated based on traffic tier: Tier 1 (>10K RPM): 50 connections, Tier 2 (1K-10K RPM): 20 connections, Tier 3 (<1K RPM): 10 connections. Connection pool exhaustion triggers a P1 alert.",
+        "metadata": {
+            "title": "Engineering Wiki — Database Standards",
+            "source": "wiki_database.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Backup and Recovery\nPostgreSQL databases are backed up continuously using WAL archiving to S3. Point-in-time recovery is available for the last 30 days. Full snapshots are taken daily at 03:00 UTC. Recovery testing is performed quarterly — the database team restores a production backup to staging and verifies data integrity. RTO target is 1 hour, RPO target is 5 minutes.",
+        "context": "Backup and Recovery section of the “Database Standards and Practices — Engineering Wiki” document. It details PostgreSQL backup strategy: continuous WAL archiving to S3, 30‑day point‑in‑time recovery, daily snapshots at 03:00 UTC, quarterly recovery testing, with RTO target 1 hour and RPO target 5 minutes.",
+        "retrieval_text": "Backup and Recovery section of the “Database Standards and Practices — Engineering Wiki” document. It details PostgreSQL backup strategy: continuous WAL archiving to S3, 30‑day point‑in‑time recovery, daily snapshots at 03:00 UTC, quarterly recovery testing, with RTO target 1 hour and RPO target 5 minutes.\n\nBackup and Recovery\nPostgreSQL databases are backed up continuously using WAL archiving to S3. Point-in-time recovery is available for the last 30 days. Full snapshots are taken daily at 03:00 UTC. Recovery testing is performed quarterly — the database team restores a production backup to staging and verifies data integrity. RTO target is 1 hour, RPO target is 5 minutes.",
+        "metadata": {
+            "title": "Engineering Wiki — Database Standards",
+            "source": "wiki_database.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Data Classification\nAll database tables must be tagged with a data classification level: PUBLIC, INTERNAL, CONFIDENTIAL, or RESTRICTED. RESTRICTED data (PII, financial records) requires encryption at rest using AES-256 and column-level encryption for sensitive fields. Access to RESTRICTED databases requires approval from the Data Governance team.",
+        "context": "Database Standards and Practices — Engineering Wiki.  \nTopic: Data classification policy for database tables, including required tagging levels (PUBLIC, INTERNAL, CONFIDENTIAL, RESTRICTED), encryption requirements for RESTRICTED data (AES‑256 at rest and column‑level encryption), and the need for Data Governance approval to access RESTRICTED databases.",
+        "retrieval_text": "Database Standards and Practices — Engineering Wiki.  \nTopic: Data classification policy for database tables, including required tagging levels (PUBLIC, INTERNAL, CONFIDENTIAL, RESTRICTED), encryption requirements for RESTRICTED data (AES‑256 at rest and column‑level encryption), and the need for Data Governance approval to access RESTRICTED databases.\n\nData Classification\nAll database tables must be tagged with a data classification level: PUBLIC, INTERNAL, CONFIDENTIAL, or RESTRICTED. RESTRICTED data (PII, financial records) requires encryption at rest using AES-256 and column-level encryption for sensitive fields. Access to RESTRICTED databases requires approval from the Data Governance team.",
+        "metadata": {
+            "title": "Engineering Wiki — Database Standards",
+            "source": "wiki_database.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "API Design Guidelines — Engineering Wiki\n\nREST API Standards\nAll public APIs follow REST conventions with JSON request and response bodies. API versioning uses URL path versioning (e.g., /v1/users, /v2/users). Deprecation notices must be communicated 6 months before removal. All endpoints require authentication via Bearer tokens in the Authorization header.",
+        "context": "API Design Guidelines — Engineering Wiki  \nTopic: REST API Standards – outlines conventions for public APIs, including JSON payloads, URL path versioning (e.g., /v1/users), 6‑month deprecation notice policy, and mandatory Bearer‑token authentication in the Authorization header.",
+        "retrieval_text": "API Design Guidelines — Engineering Wiki  \nTopic: REST API Standards – outlines conventions for public APIs, including JSON payloads, URL path versioning (e.g., /v1/users), 6‑month deprecation notice policy, and mandatory Bearer‑token authentication in the Authorization header.\n\nAPI Design Guidelines — Engineering Wiki\n\nREST API Standards\nAll public APIs follow REST conventions with JSON request and response bodies. API versioning uses URL path versioning (e.g., /v1/users, /v2/users). Deprecation notices must be communicated 6 months before removal. All endpoints require authentication via Bearer tokens in the Authorization header.",
+        "metadata": {
+            "title": "Engineering Wiki — API Design Guidelines",
+            "source": "wiki_api.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Rate Limiting\nPublic APIs are rate limited to 1000 requests per minute per API key. Internal service-to-service calls use a separate rate limit of 10,000 RPM. Rate limit headers (X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset) must be included in all responses. Clients exceeding the rate limit receive a 429 Too Many Requests response with a Retry-After header.",
+        "context": "API Design Guidelines — Engineering Wiki, Rate Limiting section: discusses public API limits (1000 RPM per key), internal service-to-service limits (10,000 RPM), required rate‑limit headers, and 429 error handling with Retry‑After.",
+        "retrieval_text": "API Design Guidelines — Engineering Wiki, Rate Limiting section: discusses public API limits (1000 RPM per key), internal service-to-service limits (10,000 RPM), required rate‑limit headers, and 429 error handling with Retry‑After.\n\nRate Limiting\nPublic APIs are rate limited to 1000 requests per minute per API key. Internal service-to-service calls use a separate rate limit of 10,000 RPM. Rate limit headers (X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset) must be included in all responses. Clients exceeding the rate limit receive a 429 Too Many Requests response with a Retry-After header.",
+        "metadata": {
+            "title": "Engineering Wiki — API Design Guidelines",
+            "source": "wiki_api.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Error Handling\nError responses follow the RFC 7807 Problem Details format. All errors include: type (URI reference), title (human-readable), status (HTTP status code), detail (specific explanation), and instance (URI of the specific occurrence). Internal errors must not leak implementation details — stack traces and internal service names are stripped from external responses.",
+        "context": "API Design Guidelines — Engineering Wiki  \nTopic: Error Handling for public APIs.  \nKey points: Use RFC 7807 Problem Details format; include type, title, status, detail, instance. Internal errors must omit stack traces and service names.",
+        "retrieval_text": "API Design Guidelines — Engineering Wiki  \nTopic: Error Handling for public APIs.  \nKey points: Use RFC 7807 Problem Details format; include type, title, status, detail, instance. Internal errors must omit stack traces and service names.\n\nError Handling\nError responses follow the RFC 7807 Problem Details format. All errors include: type (URI reference), title (human-readable), status (HTTP status code), detail (specific explanation), and instance (URI of the specific occurrence). Internal errors must not leak implementation details — stack traces and internal service names are stripped from external responses.",
+        "metadata": {
+            "title": "Engineering Wiki — API Design Guidelines",
+            "source": "wiki_api.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Pagination\nList endpoints use cursor-based pagination with the following query parameters: limit (default 20, max 100), cursor (opaque string), and order (asc/desc). Response includes next_cursor and has_more fields. Offset-based pagination is prohibited for datasets over 10,000 records due to performance degradation.",
+        "context": "API Design Guidelines — Engineering Wiki  \nTopic: Pagination strategy for list endpoints.  \nKey points: cursor-based pagination with `limit` (default 20, max 100), `cursor`, and `order` (asc/desc) parameters; responses include `next_cursor` and `has_more`. Offset-based pagination is disallowed for datasets exceeding 10,000 records.",
+        "retrieval_text": "API Design Guidelines — Engineering Wiki  \nTopic: Pagination strategy for list endpoints.  \nKey points: cursor-based pagination with `limit` (default 20, max 100), `cursor`, and `order` (asc/desc) parameters; responses include `next_cursor` and `has_more`. Offset-based pagination is disallowed for datasets exceeding 10,000 records.\n\nPagination\nList endpoints use cursor-based pagination with the following query parameters: limit (default 20, max 100), cursor (opaque string), and order (asc/desc). Response includes next_cursor and has_more fields. Offset-based pagination is prohibited for datasets over 10,000 records due to performance degradation.",
+        "metadata": {
+            "title": "Engineering Wiki — API Design Guidelines",
+            "source": "wiki_api.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Documentation\nAll APIs must be documented using OpenAPI 3.0 specifications. Documentation is auto-generated and published to the API portal at api.acme.com/docs. Each endpoint must include: description, request/response schemas, example payloads, error codes, and rate limit information. API documentation is reviewed as part of the PR process.",
+        "context": "API Design Guidelines — Engineering Wiki: Documentation section – outlines that all public APIs must be documented with OpenAPI 3.0, auto‑generated and published to api.acme.com/docs. Each endpoint must include description, request/response schemas, example payloads, error codes, and rate‑limit details, and the documentation is reviewed during the PR process.",
+        "retrieval_text": "API Design Guidelines — Engineering Wiki: Documentation section – outlines that all public APIs must be documented with OpenAPI 3.0, auto‑generated and published to api.acme.com/docs. Each endpoint must include description, request/response schemas, example payloads, error codes, and rate‑limit details, and the documentation is reviewed during the PR process.\n\nDocumentation\nAll APIs must be documented using OpenAPI 3.0 specifications. Documentation is auto-generated and published to the API portal at api.acme.com/docs. Each endpoint must include: description, request/response schemas, example payloads, error codes, and rate limit information. API documentation is reviewed as part of the PR process.",
+        "metadata": {
+            "title": "Engineering Wiki — API Design Guidelines",
+            "source": "wiki_api.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Travel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1\n\nTravel Authorization\nAll business travel must be pre-approved by the employee's direct manager via the TravelDesk portal. International travel requires additional approval from the department VP. Travel requests should be submitted at least 14 business days in advance. Emergency travel can be approved retroactively with VP sign-off within 48 hours of return.",
+        "context": "Travel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1  \nTravel Authorization: outlines that all business travel must be pre‑approved by the employee’s direct manager through the TravelDesk portal, with international trips requiring additional VP approval. Travel requests must be submitted at least 14 business days in advance, and emergency travel can be approved retroactively with VP sign‑off within 48 hours of return.",
+        "retrieval_text": "Travel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1  \nTravel Authorization: outlines that all business travel must be pre‑approved by the employee’s direct manager through the TravelDesk portal, with international trips requiring additional VP approval. Travel requests must be submitted at least 14 business days in advance, and emergency travel can be approved retroactively with VP sign‑off within 48 hours of return.\n\nTravel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1\n\nTravel Authorization\nAll business travel must be pre-approved by the employee's direct manager via the TravelDesk portal. International travel requires additional approval from the department VP. Travel requests should be submitted at least 14 business days in advance. Emergency travel can be approved retroactively with VP sign-off within 48 hours of return.",
+        "metadata": {
+            "title": "Employee Handbook — Travel and Expenses Policy",
+            "source": "handbook_travel.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Booking Standards\nFlights must be booked through the corporate travel portal (managed by Corporate Travel Management). Economy class is standard for flights under 6 hours; premium economy is permitted for flights over 6 hours. Business class requires VP approval and is generally reserved for executive leadership. Hotel bookings should not exceed the GSA per diem rate for the destination city.",
+        "context": "Travel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1: Booking Standards for business travel, covering flight booking through the corporate portal, class eligibility (economy, premium economy, business with VP approval), and hotel per‑diem limits tied to the GSA rate.",
+        "retrieval_text": "Travel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1: Booking Standards for business travel, covering flight booking through the corporate portal, class eligibility (economy, premium economy, business with VP approval), and hotel per‑diem limits tied to the GSA rate.\n\nBooking Standards\nFlights must be booked through the corporate travel portal (managed by Corporate Travel Management). Economy class is standard for flights under 6 hours; premium economy is permitted for flights over 6 hours. Business class requires VP approval and is generally reserved for executive leadership. Hotel bookings should not exceed the GSA per diem rate for the destination city.",
+        "metadata": {
+            "title": "Employee Handbook — Travel and Expenses Policy",
+            "source": "handbook_travel.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Expense Reimbursement\nEmployees must submit expense reports within 30 days of travel completion through the Concur expense system. Receipts are required for all expenses over $25. Meal expenses follow the company per diem: $75/day domestic, $100/day international. Alcohol is not reimbursable. Reimbursements are processed in the next payroll cycle following approval.",
+        "context": "Travel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1.  \nTopic: Expense reimbursement procedures for business travel.  \nKey points: submit reports within 30 days via Concur; receipts required for expenses over $25; per‑diem rates of $75/day domestic and $100/day international; alcohol is not reimbursable; reimbursements processed in the next payroll cycle.",
+        "retrieval_text": "Travel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1.  \nTopic: Expense reimbursement procedures for business travel.  \nKey points: submit reports within 30 days via Concur; receipts required for expenses over $25; per‑diem rates of $75/day domestic and $100/day international; alcohol is not reimbursable; reimbursements processed in the next payroll cycle.\n\nExpense Reimbursement\nEmployees must submit expense reports within 30 days of travel completion through the Concur expense system. Receipts are required for all expenses over $25. Meal expenses follow the company per diem: $75/day domestic, $100/day international. Alcohol is not reimbursable. Reimbursements are processed in the next payroll cycle following approval.",
+        "metadata": {
+            "title": "Employee Handbook — Travel and Expenses Policy",
+            "source": "handbook_travel.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Company Credit Cards\nEmployees traveling more than 4 times per year are eligible for a corporate Amex card. Monthly statements must be reconciled within 10 business days. Personal charges on corporate cards must be flagged and reimbursed immediately. Misuse of corporate cards may result in card revocation and disciplinary action.",
+        "context": "Travel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1  \nTopic: Corporate credit‑card eligibility and usage rules.  \nKey points: Employees who travel more than four times per year qualify for a corporate Amex card; monthly statements must be reconciled within 10 business days; personal charges must be flagged and reimbursed immediately; misuse can lead to card revocation and disciplinary action.",
+        "retrieval_text": "Travel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1  \nTopic: Corporate credit‑card eligibility and usage rules.  \nKey points: Employees who travel more than four times per year qualify for a corporate Amex card; monthly statements must be reconciled within 10 business days; personal charges must be flagged and reimbursed immediately; misuse can lead to card revocation and disciplinary action.\n\nCompany Credit Cards\nEmployees traveling more than 4 times per year are eligible for a corporate Amex card. Monthly statements must be reconciled within 10 business days. Personal charges on corporate cards must be flagged and reimbursed immediately. Misuse of corporate cards may result in card revocation and disciplinary action.",
+        "metadata": {
+            "title": "Employee Handbook — Travel and Expenses Policy",
+            "source": "handbook_travel.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Mileage and Ground Transportation\nPersonal vehicle mileage is reimbursed at the current IRS rate ($0.67/mile for 2024). Ride-share services (Uber, Lyft) are preferred over rental cars for trips under 100 miles. Rental cars require manager approval and must include the company's insurance waiver. Parking and tolls are reimbursable with receipts.",
+        "context": "Travel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1.  \nTopic: Mileage reimbursement and ground‑transportation rules.  \nKey points: IRS mileage rate of $0.67/mile for 2024; ride‑share (Uber, Lyft) preferred over rental cars for trips under 100 miles; rental cars require manager approval and the company’s insurance waiver; parking and tolls are reimbursable with receipts.",
+        "retrieval_text": "Travel and Expenses Policy — ACME Corporation Employee Handbook, Section 5.1.  \nTopic: Mileage reimbursement and ground‑transportation rules.  \nKey points: IRS mileage rate of $0.67/mile for 2024; ride‑share (Uber, Lyft) preferred over rental cars for trips under 100 miles; rental cars require manager approval and the company’s insurance waiver; parking and tolls are reimbursable with receipts.\n\nMileage and Ground Transportation\nPersonal vehicle mileage is reimbursed at the current IRS rate ($0.67/mile for 2024). Ride-share services (Uber, Lyft) are preferred over rental cars for trips under 100 miles. Rental cars require manager approval and must include the company's insurance waiver. Parking and tolls are reimbursable with receipts.",
+        "metadata": {
+            "title": "Employee Handbook — Travel and Expenses Policy",
+            "source": "handbook_travel.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Performance Review Process — ACME Corporation Employee Handbook, Section 6.2\n\nReview Cycle\nACME conducts formal performance reviews twice per year: mid-year (June) and year-end (December). The mid-year review is a checkpoint focused on progress against goals and course correction. The year-end review is comprehensive and determines compensation adjustments, bonuses, and promotion eligibility.",
+        "context": "Performance Review Process — ACME Corporation Employee Handbook, Section 6.2.  \nThis excerpt explains ACME’s review cycle: formal performance reviews are held twice a year—mid‑year in June (a progress checkpoint) and year‑end in December (a comprehensive review that determines compensation, bonuses, and promotion eligibility).",
+        "retrieval_text": "Performance Review Process — ACME Corporation Employee Handbook, Section 6.2.  \nThis excerpt explains ACME’s review cycle: formal performance reviews are held twice a year—mid‑year in June (a progress checkpoint) and year‑end in December (a comprehensive review that determines compensation, bonuses, and promotion eligibility).\n\nPerformance Review Process — ACME Corporation Employee Handbook, Section 6.2\n\nReview Cycle\nACME conducts formal performance reviews twice per year: mid-year (June) and year-end (December). The mid-year review is a checkpoint focused on progress against goals and course correction. The year-end review is comprehensive and determines compensation adjustments, bonuses, and promotion eligibility.",
+        "metadata": {
+            "title": "Employee Handbook — Performance Review Process",
+            "source": "handbook_performance.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Goal Setting\nAt the start of each fiscal year (January), employees work with their managers to set 3-5 measurable goals aligned with team and company objectives. Goals follow the SMART framework (Specific, Measurable, Achievable, Relevant, Time-bound). Goals are documented in Workday and can be adjusted at mid-year with manager approval.",
+        "context": "Goal Setting section of the ACME Corporation Employee Handbook, Section 6.2 – outlines the process for setting 3‑5 SMART goals with managers at the start of each fiscal year (January), documenting them in Workday, and allowing mid‑year adjustments with manager approval.",
+        "retrieval_text": "Goal Setting section of the ACME Corporation Employee Handbook, Section 6.2 – outlines the process for setting 3‑5 SMART goals with managers at the start of each fiscal year (January), documenting them in Workday, and allowing mid‑year adjustments with manager approval.\n\nGoal Setting\nAt the start of each fiscal year (January), employees work with their managers to set 3-5 measurable goals aligned with team and company objectives. Goals follow the SMART framework (Specific, Measurable, Achievable, Relevant, Time-bound). Goals are documented in Workday and can be adjusted at mid-year with manager approval.",
+        "metadata": {
+            "title": "Employee Handbook — Performance Review Process",
+            "source": "handbook_performance.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Rating Scale\nEmployees are rated on a 5-point scale: Exceptional (5), Exceeds Expectations (4), Meets Expectations (3), Needs Improvement (2), and Unsatisfactory (1). Ratings are calibrated across teams during leadership calibration sessions to ensure consistency. A rating of 2 or below triggers a Performance Improvement Plan (PIP).",
+        "context": "Performance Review Process — ACME Corporation Employee Handbook, Section 6.2.  \nThis excerpt explains the 5‑point rating scale used in ACME’s biannual performance reviews, the calibration process that aligns ratings across teams, and the rule that a rating of 2 (Needs Improvement) or lower initiates a Performance Improvement Plan (PIP).",
+        "retrieval_text": "Performance Review Process — ACME Corporation Employee Handbook, Section 6.2.  \nThis excerpt explains the 5‑point rating scale used in ACME’s biannual performance reviews, the calibration process that aligns ratings across teams, and the rule that a rating of 2 (Needs Improvement) or lower initiates a Performance Improvement Plan (PIP).\n\nRating Scale\nEmployees are rated on a 5-point scale: Exceptional (5), Exceeds Expectations (4), Meets Expectations (3), Needs Improvement (2), and Unsatisfactory (1). Ratings are calibrated across teams during leadership calibration sessions to ensure consistency. A rating of 2 or below triggers a Performance Improvement Plan (PIP).",
+        "metadata": {
+            "title": "Employee Handbook — Performance Review Process",
+            "source": "handbook_performance.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "360 Feedback\nYear-end reviews include 360 feedback from peers, direct reports (for managers), and cross-functional partners. Employees nominate 3-5 peers for feedback, and managers may add additional reviewers. Feedback is collected anonymously through Workday and shared with the employee during the review discussion.",
+        "context": "Performance Review Process — ACME Corporation Employee Handbook, Section 6.2: 360‑feedback component of year‑end reviews (December). Discusses anonymous peer, direct‑report, and cross‑functional partner feedback collected via Workday, with employees nominating 3‑5 peers and managers adding reviewers.",
+        "retrieval_text": "Performance Review Process — ACME Corporation Employee Handbook, Section 6.2: 360‑feedback component of year‑end reviews (December). Discusses anonymous peer, direct‑report, and cross‑functional partner feedback collected via Workday, with employees nominating 3‑5 peers and managers adding reviewers.\n\n360 Feedback\nYear-end reviews include 360 feedback from peers, direct reports (for managers), and cross-functional partners. Employees nominate 3-5 peers for feedback, and managers may add additional reviewers. Feedback is collected anonymously through Workday and shared with the employee during the review discussion.",
+        "metadata": {
+            "title": "Employee Handbook — Performance Review Process",
+            "source": "handbook_performance.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Promotion Criteria\nPromotions require: sustained high performance (rating of 4+ for two consecutive cycles), demonstrated capability at the next level, manager nomination, and skip-level approval. Promotion decisions are finalized during the February talent review. Off-cycle promotions require VP approval and are limited to exceptional circumstances.",
+        "context": "Promotion criteria excerpt from the ACME Corporation Employee Handbook, Section 6.2 (Performance Review Process). It details the requirements for promotion—sustained 4+ ratings over two cycles, demonstrated next‑level capability, manager nomination, skip‑level approval, and final decisions made during the February talent review. Off‑cycle promotions are limited and require VP approval.",
+        "retrieval_text": "Promotion criteria excerpt from the ACME Corporation Employee Handbook, Section 6.2 (Performance Review Process). It details the requirements for promotion—sustained 4+ ratings over two cycles, demonstrated next‑level capability, manager nomination, skip‑level approval, and final decisions made during the February talent review. Off‑cycle promotions are limited and require VP approval.\n\nPromotion Criteria\nPromotions require: sustained high performance (rating of 4+ for two consecutive cycles), demonstrated capability at the next level, manager nomination, and skip-level approval. Promotion decisions are finalized during the February talent review. Off-cycle promotions require VP approval and are limited to exceptional circumstances.",
+        "metadata": {
+            "title": "Employee Handbook — Performance Review Process",
+            "source": "handbook_performance.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Code of Conduct — ACME Corporation Employee Handbook, Section 1.1\n\nCore Values\nACME is committed to maintaining a workplace built on integrity, respect, and accountability. All employees, contractors, and partners are expected to uphold these standards in every interaction, whether with colleagues, customers, or the public.",
+        "context": "Document: ACME Corporation Employee Handbook, Section 1.1 – Code of Conduct.  \nTopic: Core Values – the company’s commitment to integrity, respect, and accountability.",
+        "retrieval_text": "Document: ACME Corporation Employee Handbook, Section 1.1 – Code of Conduct.  \nTopic: Core Values – the company’s commitment to integrity, respect, and accountability.\n\nCode of Conduct — ACME Corporation Employee Handbook, Section 1.1\n\nCore Values\nACME is committed to maintaining a workplace built on integrity, respect, and accountability. All employees, contractors, and partners are expected to uphold these standards in every interaction, whether with colleagues, customers, or the public.",
+        "metadata": {
+            "title": "Employee Handbook — Code of Conduct",
+            "source": "handbook_conduct.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Conflicts of Interest\nEmployees must disclose any personal, financial, or familial relationships that could influence business decisions. Outside employment is permitted with manager approval, provided it does not conflict with ACME responsibilities or involve competitors. Board positions at other companies require General Counsel approval. All conflicts must be reported through the Ethics Hotline or directly to the Compliance team.",
+        "context": "Code of Conduct — ACME Corporation Employee Handbook, Section 1.1  \nTopic: Conflicts of Interest policy.  \nKey points: employees must disclose personal, financial, or familial ties that could affect business decisions; outside employment requires manager approval and must not conflict with ACME duties or involve competitors; board positions at other companies need General Counsel approval; conflicts are reported via the Ethics Hotline or directly to the Compliance team.",
+        "retrieval_text": "Code of Conduct — ACME Corporation Employee Handbook, Section 1.1  \nTopic: Conflicts of Interest policy.  \nKey points: employees must disclose personal, financial, or familial ties that could affect business decisions; outside employment requires manager approval and must not conflict with ACME duties or involve competitors; board positions at other companies need General Counsel approval; conflicts are reported via the Ethics Hotline or directly to the Compliance team.\n\nConflicts of Interest\nEmployees must disclose any personal, financial, or familial relationships that could influence business decisions. Outside employment is permitted with manager approval, provided it does not conflict with ACME responsibilities or involve competitors. Board positions at other companies require General Counsel approval. All conflicts must be reported through the Ethics Hotline or directly to the Compliance team.",
+        "metadata": {
+            "title": "Employee Handbook — Code of Conduct",
+            "source": "handbook_conduct.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Anti-Harassment Policy\nACME maintains a zero-tolerance policy for harassment, discrimination, and retaliation. This includes but is not limited to harassment based on race, gender, sexual orientation, religion, disability, age, or national origin. Employees who experience or witness harassment should report it to HR, their manager, or the anonymous Ethics Hotline (1-800-555-ACME). All reports are investigated promptly and confidentially.",
+        "context": "Code of Conduct — ACME Corporation Employee Handbook, Section 1.1  \nTopic: Anti‑Harassment Policy  \nKey entities: ACME, HR, managers, Ethics Hotline (1‑800‑555‑ACME).",
+        "retrieval_text": "Code of Conduct — ACME Corporation Employee Handbook, Section 1.1  \nTopic: Anti‑Harassment Policy  \nKey entities: ACME, HR, managers, Ethics Hotline (1‑800‑555‑ACME).\n\nAnti-Harassment Policy\nACME maintains a zero-tolerance policy for harassment, discrimination, and retaliation. This includes but is not limited to harassment based on race, gender, sexual orientation, religion, disability, age, or national origin. Employees who experience or witness harassment should report it to HR, their manager, or the anonymous Ethics Hotline (1-800-555-ACME). All reports are investigated promptly and confidentially.",
+        "metadata": {
+            "title": "Employee Handbook — Code of Conduct",
+            "source": "handbook_conduct.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Gifts and Entertainment\nEmployees may accept business gifts valued at $100 or less per occasion. Gifts exceeding $100 must be reported to the Compliance team. Government employees and officials may not be offered gifts of any value. Entertainment (meals, events) is permissible if it has a clear business purpose and does not create an obligation.",
+        "context": "Code of Conduct — ACME Corporation Employee Handbook, Section 1.1: Gifts and Entertainment policy. This section explains that employees may accept business gifts up to $100 per occasion, must report gifts over $100 to the Compliance team, are prohibited from offering any gifts to government employees or officials, and may accept entertainment (meals, events) only if it has a clear business purpose and does not create an obligation.",
+        "retrieval_text": "Code of Conduct — ACME Corporation Employee Handbook, Section 1.1: Gifts and Entertainment policy. This section explains that employees may accept business gifts up to $100 per occasion, must report gifts over $100 to the Compliance team, are prohibited from offering any gifts to government employees or officials, and may accept entertainment (meals, events) only if it has a clear business purpose and does not create an obligation.\n\nGifts and Entertainment\nEmployees may accept business gifts valued at $100 or less per occasion. Gifts exceeding $100 must be reported to the Compliance team. Government employees and officials may not be offered gifts of any value. Entertainment (meals, events) is permissible if it has a clear business purpose and does not create an obligation.",
+        "metadata": {
+            "title": "Employee Handbook — Code of Conduct",
+            "source": "handbook_conduct.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Confidentiality\nAll proprietary information, trade secrets, and non-public business data must be treated as confidential. Employees must not share confidential information outside the company without authorization. This obligation continues after employment ends. Breaches of confidentiality may result in termination and legal action.",
+        "context": "This excerpt is from the ACME Corporation Employee Handbook, Section 1.1, detailing the confidentiality policy that requires employees to keep proprietary information, trade secrets, and non‑public business data confidential, prohibits sharing it outside the company, and states that the obligation continues after employment ends, with potential termination and legal action for breaches.",
+        "retrieval_text": "This excerpt is from the ACME Corporation Employee Handbook, Section 1.1, detailing the confidentiality policy that requires employees to keep proprietary information, trade secrets, and non‑public business data confidential, prohibits sharing it outside the company, and states that the obligation continues after employment ends, with potential termination and legal action for breaches.\n\nConfidentiality\nAll proprietary information, trade secrets, and non-public business data must be treated as confidential. Employees must not share confidential information outside the company without authorization. This obligation continues after employment ends. Breaches of confidentiality may result in termination and legal action.",
+        "metadata": {
+            "title": "Employee Handbook — Code of Conduct",
+            "source": "handbook_conduct.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Social Media\nEmployees may use personal social media but must not represent themselves as speaking for ACME unless authorized. Sharing confidential business information, internal discussions, or unreleased product details on social media is prohibited. The Communications team manages all official ACME social media accounts.",
+        "context": "Document: ACME Corporation Employee Handbook, Section 1.1 – Code of Conduct.  \nTopic: Social Media policy for employees.  \nKey points: employees may use personal accounts but cannot claim to speak for ACME unless authorized; sharing confidential or unreleased information is prohibited; the Communications team manages official ACME social media accounts.",
+        "retrieval_text": "Document: ACME Corporation Employee Handbook, Section 1.1 – Code of Conduct.  \nTopic: Social Media policy for employees.  \nKey points: employees may use personal accounts but cannot claim to speak for ACME unless authorized; sharing confidential or unreleased information is prohibited; the Communications team manages official ACME social media accounts.\n\nSocial Media\nEmployees may use personal social media but must not represent themselves as speaking for ACME unless authorized. Sharing confidential business information, internal discussions, or unreleased product details on social media is prohibited. The Communications team manages all official ACME social media accounts.",
+        "metadata": {
+            "title": "Employee Handbook — Code of Conduct",
+            "source": "handbook_conduct.pdf",
+            "chunk_index": 5,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Q2 2024 Financial Results — ACME Corporation\n\nRevenue Summary\nACME Corporation reported total revenue of $3.9 billion for Q2 2024, representing a 9% increase year-over-year. Cloud services revenue reached $1.8 billion, up 22% year-over-year. Hardware revenue was $1.5 billion, flat compared to Q2 2023. Consulting services contributed $600 million, down 8% due to project completion cycles.",
+        "context": "Document: Q2 2024 Financial Results – ACME Corporation  \nTopic: Revenue Summary for Q2 2024, covering total revenue ($3.9 billion, +9 % YoY), cloud services ($1.8 billion, +22 % YoY), hardware ($1.5 billion, flat vs Q2 2023), and consulting services ($600 million, –8 % YoY).",
+        "retrieval_text": "Document: Q2 2024 Financial Results – ACME Corporation  \nTopic: Revenue Summary for Q2 2024, covering total revenue ($3.9 billion, +9 % YoY), cloud services ($1.8 billion, +22 % YoY), hardware ($1.5 billion, flat vs Q2 2023), and consulting services ($600 million, –8 % YoY).\n\nQ2 2024 Financial Results — ACME Corporation\n\nRevenue Summary\nACME Corporation reported total revenue of $3.9 billion for Q2 2024, representing a 9% increase year-over-year. Cloud services revenue reached $1.8 billion, up 22% year-over-year. Hardware revenue was $1.5 billion, flat compared to Q2 2023. Consulting services contributed $600 million, down 8% due to project completion cycles.",
+        "metadata": {
+            "title": "Q2 2024 Financial Report",
+            "source": "q2_report.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Operating Margins\nGross margin for Q2 was 38%, down from 40% in Q1 due to increased hardware component costs. Operating expenses totaled $2.8 billion, with R&D spending at $650 million (17% of revenue). Sales and marketing expenses increased 12% to support the CloudSync Pro launch preparation. G&A expenses remained flat at $280 million.",
+        "context": "Operating margins section of ACME Corporation’s Q2 2024 Financial Results, detailing gross margin (38% vs 40% in Q1), total operating expenses ($2.8 billion), R&D spend ($650 million, 17% of revenue), sales & marketing expense increase (12% for CloudSync Pro launch), and flat G&A expenses ($280 million).",
+        "retrieval_text": "Operating margins section of ACME Corporation’s Q2 2024 Financial Results, detailing gross margin (38% vs 40% in Q1), total operating expenses ($2.8 billion), R&D spend ($650 million, 17% of revenue), sales & marketing expense increase (12% for CloudSync Pro launch), and flat G&A expenses ($280 million).\n\nOperating Margins\nGross margin for Q2 was 38%, down from 40% in Q1 due to increased hardware component costs. Operating expenses totaled $2.8 billion, with R&D spending at $650 million (17% of revenue). Sales and marketing expenses increased 12% to support the CloudSync Pro launch preparation. G&A expenses remained flat at $280 million.",
+        "metadata": {
+            "title": "Q2 2024 Financial Report",
+            "source": "q2_report.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Customer Metrics\nTotal enterprise customers grew to 28,000, up 15% year-over-year. Net revenue retention rate was 118%, indicating strong expansion within existing accounts. Customer acquisition cost decreased 8% due to improved marketing efficiency. Churn rate remained below 3% for the sixth consecutive quarter.",
+        "context": "Document: Q2 2024 Financial Results – ACME Corporation  \nTopic: Customer metrics for the quarter, including enterprise customer count, retention, acquisition cost, and churn.  \nKey details: 28,000 enterprise customers (15 % YoY growth), 118 % net revenue retention, 8 % lower acquisition cost, churn under 3 % for six straight quarters.",
+        "retrieval_text": "Document: Q2 2024 Financial Results – ACME Corporation  \nTopic: Customer metrics for the quarter, including enterprise customer count, retention, acquisition cost, and churn.  \nKey details: 28,000 enterprise customers (15 % YoY growth), 118 % net revenue retention, 8 % lower acquisition cost, churn under 3 % for six straight quarters.\n\nCustomer Metrics\nTotal enterprise customers grew to 28,000, up 15% year-over-year. Net revenue retention rate was 118%, indicating strong expansion within existing accounts. Customer acquisition cost decreased 8% due to improved marketing efficiency. Churn rate remained below 3% for the sixth consecutive quarter.",
+        "metadata": {
+            "title": "Q2 2024 Financial Report",
+            "source": "q2_report.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Workforce Update\nTotal headcount at end of Q2 was 32,653. The company hired 1,200 employees during the quarter, with 60% in engineering roles. The voluntary attrition rate was 8.5%, below the industry average of 12%. The company announced plans to open new offices in Austin and Bangalore in Q3.",
+        "context": "Workforce metrics from ACME Corporation’s Q2 2024 Financial Results: end‑quarter headcount of 32,653, 1,200 new hires (60 % engineering), voluntary attrition of 8.5 %, and announced plans to open new offices in Austin and Bangalore in Q3.",
+        "retrieval_text": "Workforce metrics from ACME Corporation’s Q2 2024 Financial Results: end‑quarter headcount of 32,653, 1,200 new hires (60 % engineering), voluntary attrition of 8.5 %, and announced plans to open new offices in Austin and Bangalore in Q3.\n\nWorkforce Update\nTotal headcount at end of Q2 was 32,653. The company hired 1,200 employees during the quarter, with 60% in engineering roles. The voluntary attrition rate was 8.5%, below the industry average of 12%. The company announced plans to open new offices in Austin and Bangalore in Q3.",
+        "metadata": {
+            "title": "Q2 2024 Financial Report",
+            "source": "q2_report.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Capital Allocation\nThe company generated $800 million in free cash flow during Q2. Share repurchases totaled $200 million. Capital expenditure was $350 million, primarily for data center expansion. The company maintains $4.2 billion in cash and equivalents with zero long-term debt.",
+        "context": "Capital Allocation section of ACME Corporation’s Q2 2024 Financial Results, detailing free cash flow, share repurchases, capital expenditures for data‑center expansion, and the company’s cash balance and debt status.",
+        "retrieval_text": "Capital Allocation section of ACME Corporation’s Q2 2024 Financial Results, detailing free cash flow, share repurchases, capital expenditures for data‑center expansion, and the company’s cash balance and debt status.\n\nCapital Allocation\nThe company generated $800 million in free cash flow during Q2. Share repurchases totaled $200 million. Capital expenditure was $350 million, primarily for data center expansion. The company maintains $4.2 billion in cash and equivalents with zero long-term debt.",
+        "metadata": {
+            "title": "Q2 2024 Financial Report",
+            "source": "q2_report.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "CI/CD Pipeline Configuration Guide — Engineering Wiki\n\nGitHub Actions Setup\nAll repositories must use the shared workflow templates in the .github/workflows directory of the platform-configs repository. Custom workflows require Platform Engineering team approval. Workflow runs are limited to 60 minutes; long-running jobs must be split into parallel stages. Self-hosted runners are available for builds requiring GPU access or specialized hardware.",
+        "context": "CI/CD Pipeline Configuration Guide — Engineering Wiki: GitHub Actions Setup section – outlines that all repositories must use shared workflow templates from the platform‑configs repository, require Platform Engineering approval for custom workflows, enforce a 60‑minute run limit with parallel stages for long jobs, and provide self‑hosted runners for GPU or specialized hardware builds.",
+        "retrieval_text": "CI/CD Pipeline Configuration Guide — Engineering Wiki: GitHub Actions Setup section – outlines that all repositories must use shared workflow templates from the platform‑configs repository, require Platform Engineering approval for custom workflows, enforce a 60‑minute run limit with parallel stages for long jobs, and provide self‑hosted runners for GPU or specialized hardware builds.\n\nCI/CD Pipeline Configuration Guide — Engineering Wiki\n\nGitHub Actions Setup\nAll repositories must use the shared workflow templates in the .github/workflows directory of the platform-configs repository. Custom workflows require Platform Engineering team approval. Workflow runs are limited to 60 minutes; long-running jobs must be split into parallel stages. Self-hosted runners are available for builds requiring GPU access or specialized hardware.",
+        "metadata": {
+            "title": "Engineering Wiki — CI/CD Pipeline Configuration",
+            "source": "wiki_cicd.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Build Configuration\nDocker images are built using multi-stage Dockerfiles to minimize image size. Base images must use the company-approved base (acme-base:latest) which includes security patches and monitoring agents. Images are scanned with Trivy for vulnerabilities — builds with CRITICAL or HIGH CVEs are blocked automatically. Images are pushed to the internal container registry at registry.acme.internal.",
+        "context": "CI/CD Pipeline Configuration Guide — Engineering Wiki: Build Configuration section. Discusses Docker image build process using multi‑stage Dockerfiles, requirement to use the company‑approved base image `acme-base:latest`, vulnerability scanning with Trivy that blocks builds with CRITICAL or HIGH CVEs, and pushing images to the internal registry `registry.acme.internal`.",
+        "retrieval_text": "CI/CD Pipeline Configuration Guide — Engineering Wiki: Build Configuration section. Discusses Docker image build process using multi‑stage Dockerfiles, requirement to use the company‑approved base image `acme-base:latest`, vulnerability scanning with Trivy that blocks builds with CRITICAL or HIGH CVEs, and pushing images to the internal registry `registry.acme.internal`.\n\nBuild Configuration\nDocker images are built using multi-stage Dockerfiles to minimize image size. Base images must use the company-approved base (acme-base:latest) which includes security patches and monitoring agents. Images are scanned with Trivy for vulnerabilities — builds with CRITICAL or HIGH CVEs are blocked automatically. Images are pushed to the internal container registry at registry.acme.internal.",
+        "metadata": {
+            "title": "Engineering Wiki — CI/CD Pipeline Configuration",
+            "source": "wiki_cicd.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Test Requirements\nAll PRs must pass the following checks before merge: unit tests (minimum 80% coverage), integration tests, linting (ESLint for JS/TS, Black for Python), type checking (TypeScript strict mode, mypy for Python), and security scanning (Snyk for dependencies, Semgrep for code patterns). Flaky tests must be quarantined within 48 hours or the responsible team is paged.",
+        "context": "CI/CD Pipeline Configuration Guide — Engineering Wiki  \nSection: Test Requirements  \nTopic: Mandatory checks for pull requests, including unit test coverage (≥80%), integration tests, linting (ESLint for JS/TS, Black for Python), type checking (TypeScript strict mode, mypy), security scanning (Snyk, Semgrep), and a 48‑hour quarantine rule for flaky tests.",
+        "retrieval_text": "CI/CD Pipeline Configuration Guide — Engineering Wiki  \nSection: Test Requirements  \nTopic: Mandatory checks for pull requests, including unit test coverage (≥80%), integration tests, linting (ESLint for JS/TS, Black for Python), type checking (TypeScript strict mode, mypy), security scanning (Snyk, Semgrep), and a 48‑hour quarantine rule for flaky tests.\n\nTest Requirements\nAll PRs must pass the following checks before merge: unit tests (minimum 80% coverage), integration tests, linting (ESLint for JS/TS, Black for Python), type checking (TypeScript strict mode, mypy for Python), and security scanning (Snyk for dependencies, Semgrep for code patterns). Flaky tests must be quarantined within 48 hours or the responsible team is paged.",
+        "metadata": {
+            "title": "Engineering Wiki — CI/CD Pipeline Configuration",
+            "source": "wiki_cicd.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Environment Management\nACME maintains four environments: development (auto-deployed on PR creation), staging (deployed on merge to main), canary (5% production traffic), and production. Environment variables and secrets are managed through HashiCorp Vault. Each environment has isolated database instances — production data never flows to non-production environments.",
+        "context": "CI/CD Pipeline Configuration Guide — Engineering Wiki  \nEnvironment Management section: describes ACME’s four deployment environments (development, staging, canary, production), their deployment triggers (PR creation, merge to main), canary traffic allocation (5 % of production traffic), secret handling via HashiCorp Vault, and isolation of database instances to prevent production data from flowing to non‑production environments.",
+        "retrieval_text": "CI/CD Pipeline Configuration Guide — Engineering Wiki  \nEnvironment Management section: describes ACME’s four deployment environments (development, staging, canary, production), their deployment triggers (PR creation, merge to main), canary traffic allocation (5 % of production traffic), secret handling via HashiCorp Vault, and isolation of database instances to prevent production data from flowing to non‑production environments.\n\nEnvironment Management\nACME maintains four environments: development (auto-deployed on PR creation), staging (deployed on merge to main), canary (5% production traffic), and production. Environment variables and secrets are managed through HashiCorp Vault. Each environment has isolated database instances — production data never flows to non-production environments.",
+        "metadata": {
+            "title": "Engineering Wiki — CI/CD Pipeline Configuration",
+            "source": "wiki_cicd.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Artifact Management\nBuild artifacts (Docker images, npm packages, Python wheels) are stored in JFrog Artifactory with 90-day retention for development builds and indefinite retention for production releases. Artifact provenance is tracked using SLSA Level 3 attestations. Rollback artifacts are pre-cached in each deployment region for sub-minute rollback times.",
+        "context": "CI/CD Pipeline Configuration Guide — Engineering Wiki  \nArtifact Management section: explains that Docker images, npm packages, and Python wheels are stored in JFrog Artifactory with a 90‑day retention for development builds and indefinite retention for production releases. It notes that artifact provenance is tracked using SLSA Level 3 attestations and that rollback artifacts are pre‑cached in each deployment region to enable sub‑minute rollbacks.",
+        "retrieval_text": "CI/CD Pipeline Configuration Guide — Engineering Wiki  \nArtifact Management section: explains that Docker images, npm packages, and Python wheels are stored in JFrog Artifactory with a 90‑day retention for development builds and indefinite retention for production releases. It notes that artifact provenance is tracked using SLSA Level 3 attestations and that rollback artifacts are pre‑cached in each deployment region to enable sub‑minute rollbacks.\n\nArtifact Management\nBuild artifacts (Docker images, npm packages, Python wheels) are stored in JFrog Artifactory with 90-day retention for development builds and indefinite retention for production releases. Artifact provenance is tracked using SLSA Level 3 attestations. Rollback artifacts are pre-cached in each deployment region for sub-minute rollback times.",
+        "metadata": {
+            "title": "Engineering Wiki — CI/CD Pipeline Configuration",
+            "source": "wiki_cicd.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Service Mesh and Networking — Engineering Wiki\n\nService Discovery\nAll internal services register with Consul for service discovery. Service-to-service communication uses gRPC by default, with HTTP/REST as a fallback for legacy services. Service endpoints are resolved via DNS (service-name.acme.internal) with round-robin load balancing.",
+        "context": "Document: Service Mesh and Networking — Engineering Wiki  \nTopic: Service Discovery – internal services register with Consul, use gRPC (HTTP/REST fallback), and resolve endpoints via DNS (service-name.acme.internal) with round‑robin load balancing.",
+        "retrieval_text": "Document: Service Mesh and Networking — Engineering Wiki  \nTopic: Service Discovery – internal services register with Consul, use gRPC (HTTP/REST fallback), and resolve endpoints via DNS (service-name.acme.internal) with round‑robin load balancing.\n\nService Mesh and Networking — Engineering Wiki\n\nService Discovery\nAll internal services register with Consul for service discovery. Service-to-service communication uses gRPC by default, with HTTP/REST as a fallback for legacy services. Service endpoints are resolved via DNS (service-name.acme.internal) with round-robin load balancing.",
+        "metadata": {
+            "title": "Engineering Wiki — Service Mesh and Networking",
+            "source": "wiki_networking.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Istio Service Mesh\nACME uses Istio as the service mesh layer. All inter-service traffic is encrypted with mutual TLS (mTLS). Traffic policies are defined using Istio VirtualService and DestinationRule resources. Circuit breakers are configured with a 50% error threshold — when a downstream service exceeds this, requests are short-circuited for 30 seconds.",
+        "context": "Service Mesh and Networking — Engineering Wiki  \nTopic: Istio Service Mesh configuration at ACME, covering mutual TLS, traffic policies via Istio VirtualService and DestinationRule, and a 50% error‑threshold circuit breaker that short‑circuits requests for 30 seconds.",
+        "retrieval_text": "Service Mesh and Networking — Engineering Wiki  \nTopic: Istio Service Mesh configuration at ACME, covering mutual TLS, traffic policies via Istio VirtualService and DestinationRule, and a 50% error‑threshold circuit breaker that short‑circuits requests for 30 seconds.\n\nIstio Service Mesh\nACME uses Istio as the service mesh layer. All inter-service traffic is encrypted with mutual TLS (mTLS). Traffic policies are defined using Istio VirtualService and DestinationRule resources. Circuit breakers are configured with a 50% error threshold — when a downstream service exceeds this, requests are short-circuited for 30 seconds.",
+        "metadata": {
+            "title": "Engineering Wiki — Service Mesh and Networking",
+            "source": "wiki_networking.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Network Policies\nKubernetes NetworkPolicies enforce least-privilege network access. By default, pods cannot communicate with each other unless explicitly allowed. Each service defines its allowed ingress and egress targets in a network-policy.yaml file reviewed during PR. External egress is blocked by default — services requiring external API access must request a firewall rule through the Security team.",
+        "context": "Service Mesh and Networking — Engineering Wiki  \nTopic: Kubernetes NetworkPolicies – pod isolation, ingress/egress rules, and external egress restrictions.  \nKey entities: NetworkPolicies, network-policy.yaml, Security team (firewall rule requests).",
+        "retrieval_text": "Service Mesh and Networking — Engineering Wiki  \nTopic: Kubernetes NetworkPolicies – pod isolation, ingress/egress rules, and external egress restrictions.  \nKey entities: NetworkPolicies, network-policy.yaml, Security team (firewall rule requests).\n\nNetwork Policies\nKubernetes NetworkPolicies enforce least-privilege network access. By default, pods cannot communicate with each other unless explicitly allowed. Each service defines its allowed ingress and egress targets in a network-policy.yaml file reviewed during PR. External egress is blocked by default — services requiring external API access must request a firewall rule through the Security team.",
+        "metadata": {
+            "title": "Engineering Wiki — Service Mesh and Networking",
+            "source": "wiki_networking.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Load Balancing\nExternal traffic enters through AWS ALB (Application Load Balancer) with WAF (Web Application Firewall) rules. Internal traffic uses Kubernetes service load balancing. For latency-sensitive services, topology-aware routing directs traffic to the nearest available pod. Health checks run every 10 seconds with a 3-failure threshold for removing unhealthy pods.",
+        "context": "Service Mesh and Networking — Engineering Wiki  \nTopic: Load Balancing – describes how external traffic is routed through an AWS ALB with WAF rules, how internal traffic uses Kubernetes service load balancing, the use of topology‑aware routing for latency‑sensitive services, and the health‑check cadence (10 s interval, 3‑failure threshold).",
+        "retrieval_text": "Service Mesh and Networking — Engineering Wiki  \nTopic: Load Balancing – describes how external traffic is routed through an AWS ALB with WAF rules, how internal traffic uses Kubernetes service load balancing, the use of topology‑aware routing for latency‑sensitive services, and the health‑check cadence (10 s interval, 3‑failure threshold).\n\nLoad Balancing\nExternal traffic enters through AWS ALB (Application Load Balancer) with WAF (Web Application Firewall) rules. Internal traffic uses Kubernetes service load balancing. For latency-sensitive services, topology-aware routing directs traffic to the nearest available pod. Health checks run every 10 seconds with a 3-failure threshold for removing unhealthy pods.",
+        "metadata": {
+            "title": "Engineering Wiki — Service Mesh and Networking",
+            "source": "wiki_networking.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "DNS and Certificates\nInternal DNS is managed through Route 53 private hosted zones. External DNS uses Cloudflare with automatic DNSSEC. TLS certificates are provisioned automatically through cert-manager using Let's Encrypt for external services and the internal CA for inter-service communication. Certificate rotation happens automatically 30 days before expiration.",
+        "context": "Service Mesh and Networking — Engineering Wiki  \nSection: DNS and Certificates  \nTopic: Internal DNS via Route 53 private zones, external DNS via Cloudflare with DNSSEC, TLS certificates provisioned by cert‑manager using Let’s Encrypt for external services and the internal CA for inter‑service traffic, with automatic rotation 30 days before expiry.",
+        "retrieval_text": "Service Mesh and Networking — Engineering Wiki  \nSection: DNS and Certificates  \nTopic: Internal DNS via Route 53 private zones, external DNS via Cloudflare with DNSSEC, TLS certificates provisioned by cert‑manager using Let’s Encrypt for external services and the internal CA for inter‑service traffic, with automatic rotation 30 days before expiry.\n\nDNS and Certificates\nInternal DNS is managed through Route 53 private hosted zones. External DNS uses Cloudflare with automatic DNSSEC. TLS certificates are provisioned automatically through cert-manager using Let's Encrypt for external services and the internal CA for inter-service communication. Certificate rotation happens automatically 30 days before expiration.",
+        "metadata": {
+            "title": "Engineering Wiki — Service Mesh and Networking",
+            "source": "wiki_networking.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Benefits Overview — ACME Corporation Employee Handbook, Section 3.1",
+        "context": "Benefits Overview — ACME Corporation Employee Handbook, Section 3.1  \nContext: This heading appears in the ACME Corporation Employee Handbook, indicating the start of Section 3.1, which provides an overview of the company’s employee benefits.",
+        "retrieval_text": "Benefits Overview — ACME Corporation Employee Handbook, Section 3.1  \nContext: This heading appears in the ACME Corporation Employee Handbook, indicating the start of Section 3.1, which provides an overview of the company’s employee benefits.\n\nBenefits Overview — ACME Corporation Employee Handbook, Section 3.1",
+        "metadata": {
+            "title": "Employee Handbook — Benefits Overview",
+            "source": "handbook_benefits.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Health Insurance\nACME offers three health insurance plans through UnitedHealthcare: Standard PPO ($150/month employee contribution), Premium PPO ($250/month), and High-Deductible Health Plan with HSA ($75/month). Dental and vision coverage is included in all plans at no additional cost. Coverage begins on the first day of employment. Dependents can be added during open enrollment (November) or within 30 days of a qualifying life event.",
+        "context": "Health Insurance benefits from the ACME Corporation Employee Handbook, Section 3.1. The section details three UnitedHealthcare plans—Standard PPO ($150/month), Premium PPO ($250/month), and a High‑Deductible Health Plan with HSA ($75/month)—and notes that dental and vision coverage are included at no extra cost. Coverage starts on the employee’s first day, and dependents may be added during the November open enrollment period or within 30 days of a qualifying life event.",
+        "retrieval_text": "Health Insurance benefits from the ACME Corporation Employee Handbook, Section 3.1. The section details three UnitedHealthcare plans—Standard PPO ($150/month), Premium PPO ($250/month), and a High‑Deductible Health Plan with HSA ($75/month)—and notes that dental and vision coverage are included at no extra cost. Coverage starts on the employee’s first day, and dependents may be added during the November open enrollment period or within 30 days of a qualifying life event.\n\nHealth Insurance\nACME offers three health insurance plans through UnitedHealthcare: Standard PPO ($150/month employee contribution), Premium PPO ($250/month), and High-Deductible Health Plan with HSA ($75/month). Dental and vision coverage is included in all plans at no additional cost. Coverage begins on the first day of employment. Dependents can be added during open enrollment (November) or within 30 days of a qualifying life event.",
+        "metadata": {
+            "title": "Employee Handbook — Benefits Overview",
+            "source": "handbook_benefits.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Retirement Benefits\nThe company offers a 401(k) plan with immediate eligibility and a 50% employer match up to 6% of salary (effectively 3% match). Vesting is immediate for employee contributions and follows a 3-year cliff vesting schedule for employer matching. An after-tax Roth 401(k) option is also available. Financial planning consultations are available quarterly through Fidelity.",
+        "context": "Benefits Overview — ACME Corporation Employee Handbook, Section 3.1  \nRetirement Benefits: details the 401(k) plan, employer match (50% up to 6% of salary, effectively 3% match), vesting schedule (immediate for employee contributions, 3‑year cliff for employer matching), Roth 401(k) option, and quarterly financial planning consultations through Fidelity.",
+        "retrieval_text": "Benefits Overview — ACME Corporation Employee Handbook, Section 3.1  \nRetirement Benefits: details the 401(k) plan, employer match (50% up to 6% of salary, effectively 3% match), vesting schedule (immediate for employee contributions, 3‑year cliff for employer matching), Roth 401(k) option, and quarterly financial planning consultations through Fidelity.\n\nRetirement Benefits\nThe company offers a 401(k) plan with immediate eligibility and a 50% employer match up to 6% of salary (effectively 3% match). Vesting is immediate for employee contributions and follows a 3-year cliff vesting schedule for employer matching. An after-tax Roth 401(k) option is also available. Financial planning consultations are available quarterly through Fidelity.",
+        "metadata": {
+            "title": "Employee Handbook — Benefits Overview",
+            "source": "handbook_benefits.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Paid Time Off\nEmployees receive PTO based on tenure: 0-2 years: 15 days, 3-5 years: 20 days, 6+ years: 25 days. PTO accrues per pay period and can be carried over up to 5 days into the next calendar year. Unused PTO beyond the carryover limit is forfeited. Additionally, ACME provides 10 paid holidays, 5 sick days, and 3 personal days annually.",
+        "context": "Paid Time Off policy from ACME Corporation Employee Handbook, Section 3.1. It explains PTO accrual based on tenure (0‑2 years: 15 days, 3‑5 years: 20 days, 6+ years: 25 days), carry‑over limit of 5 days, forfeiture rules, and additional benefits of 10 paid holidays, 5 sick days, and 3 personal days per year.",
+        "retrieval_text": "Paid Time Off policy from ACME Corporation Employee Handbook, Section 3.1. It explains PTO accrual based on tenure (0‑2 years: 15 days, 3‑5 years: 20 days, 6+ years: 25 days), carry‑over limit of 5 days, forfeiture rules, and additional benefits of 10 paid holidays, 5 sick days, and 3 personal days per year.\n\nPaid Time Off\nEmployees receive PTO based on tenure: 0-2 years: 15 days, 3-5 years: 20 days, 6+ years: 25 days. PTO accrues per pay period and can be carried over up to 5 days into the next calendar year. Unused PTO beyond the carryover limit is forfeited. Additionally, ACME provides 10 paid holidays, 5 sick days, and 3 personal days annually.",
+        "metadata": {
+            "title": "Employee Handbook — Benefits Overview",
+            "source": "handbook_benefits.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Parental Leave\nPrimary caregivers receive 16 weeks of fully paid parental leave. Secondary caregivers receive 8 weeks of fully paid leave. Parental leave can be taken within 12 months of birth or adoption. Employees may request a gradual return-to-work schedule for up to 4 weeks following parental leave.",
+        "context": "Benefits Overview — ACME Corporation Employee Handbook, Section 3.1  \nParental Leave policy: primary caregivers receive 16 weeks of fully paid leave, secondary caregivers 8 weeks, leave may be taken within 12 months of birth or adoption, and employees can request a gradual return‑to‑work schedule for up to 4 weeks.",
+        "retrieval_text": "Benefits Overview — ACME Corporation Employee Handbook, Section 3.1  \nParental Leave policy: primary caregivers receive 16 weeks of fully paid leave, secondary caregivers 8 weeks, leave may be taken within 12 months of birth or adoption, and employees can request a gradual return‑to‑work schedule for up to 4 weeks.\n\nParental Leave\nPrimary caregivers receive 16 weeks of fully paid parental leave. Secondary caregivers receive 8 weeks of fully paid leave. Parental leave can be taken within 12 months of birth or adoption. Employees may request a gradual return-to-work schedule for up to 4 weeks following parental leave.",
+        "metadata": {
+            "title": "Employee Handbook — Benefits Overview",
+            "source": "handbook_benefits.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Professional Development\nACME provides an annual learning budget of $3,000 per employee for courses, certifications, conferences, and books. Tuition reimbursement is available for degree programs up to $10,000 per year, subject to manager approval and a minimum grade of B. Employees may take up to 5 days of paid study leave per year for exam preparation.",
+        "context": "Professional Development benefits from the ACME Corporation Employee Handbook, Section 3.1. It details an annual learning budget of $3,000 per employee, tuition reimbursement up to $10,000 per year (subject to manager approval and a minimum grade of B), and up to 5 days of paid study leave per year for exam preparation.",
+        "retrieval_text": "Professional Development benefits from the ACME Corporation Employee Handbook, Section 3.1. It details an annual learning budget of $3,000 per employee, tuition reimbursement up to $10,000 per year (subject to manager approval and a minimum grade of B), and up to 5 days of paid study leave per year for exam preparation.\n\nProfessional Development\nACME provides an annual learning budget of $3,000 per employee for courses, certifications, conferences, and books. Tuition reimbursement is available for degree programs up to $10,000 per year, subject to manager approval and a minimum grade of B. Employees may take up to 5 days of paid study leave per year for exam preparation.",
+        "metadata": {
+            "title": "Employee Handbook — Benefits Overview",
+            "source": "handbook_benefits.pdf",
+            "chunk_index": 5,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "ACME Shield — Product Specification Document v2.1\n\nProduct Overview\nACME Shield is a zero-trust security platform designed for enterprise environments. The platform provides continuous identity verification, micro-segmentation, and real-time threat detection across hybrid cloud infrastructures. ACME Shield integrates with major identity providers (Okta, Azure AD, Google Workspace) and cloud platforms (AWS, Azure, GCP).",
+        "context": "Document: ACME Shield — Product Specification Document v2.1  \nTopic: Product Overview of ACME Shield, a zero‑trust security platform for enterprise environments.  \nKey entities: ACME Shield, identity providers (Okta, Azure AD, Google Workspace), cloud platforms (AWS, Azure, GCP).",
+        "retrieval_text": "Document: ACME Shield — Product Specification Document v2.1  \nTopic: Product Overview of ACME Shield, a zero‑trust security platform for enterprise environments.  \nKey entities: ACME Shield, identity providers (Okta, Azure AD, Google Workspace), cloud platforms (AWS, Azure, GCP).\n\nACME Shield — Product Specification Document v2.1\n\nProduct Overview\nACME Shield is a zero-trust security platform designed for enterprise environments. The platform provides continuous identity verification, micro-segmentation, and real-time threat detection across hybrid cloud infrastructures. ACME Shield integrates with major identity providers (Okta, Azure AD, Google Workspace) and cloud platforms (AWS, Azure, GCP).",
+        "metadata": {
+            "title": "Product Spec — ACME Shield Security Platform",
+            "source": "spec_shield.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Core Features\nIdentity Verification: Continuous authentication using behavioral biometrics and device trust scoring. Users are re-verified based on risk signals rather than static session timeouts. Risk scores combine device health, location anomalies, and behavioral patterns.",
+        "context": "ACME Shield — Product Specification Document v2.1, Core Features section, Identity Verification subsection. Discusses continuous authentication using behavioral biometrics and device trust scoring, re‑verification based on risk signals, and risk scoring that combines device health, location anomalies, and behavioral patterns.",
+        "retrieval_text": "ACME Shield — Product Specification Document v2.1, Core Features section, Identity Verification subsection. Discusses continuous authentication using behavioral biometrics and device trust scoring, re‑verification based on risk signals, and risk scoring that combines device health, location anomalies, and behavioral patterns.\n\nCore Features\nIdentity Verification: Continuous authentication using behavioral biometrics and device trust scoring. Users are re-verified based on risk signals rather than static session timeouts. Risk scores combine device health, location anomalies, and behavioral patterns.",
+        "metadata": {
+            "title": "Product Spec — ACME Shield Security Platform",
+            "source": "spec_shield.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Micro-Segmentation: Network traffic is segmented at the application layer using policy-as-code. Policies are defined in YAML and version-controlled. Changes are automatically tested against simulation environments before deployment. Lateral movement between segments requires explicit authorization.",
+        "context": "ACME Shield — Product Specification Document v2.1, Core Features section: Micro‑Segmentation. This chunk explains that ACME Shield segments network traffic at the application layer using policy‑as‑code, with policies written in YAML, version‑controlled, automatically tested in simulation environments, and requiring explicit authorization to allow lateral movement between segments.",
+        "retrieval_text": "ACME Shield — Product Specification Document v2.1, Core Features section: Micro‑Segmentation. This chunk explains that ACME Shield segments network traffic at the application layer using policy‑as‑code, with policies written in YAML, version‑controlled, automatically tested in simulation environments, and requiring explicit authorization to allow lateral movement between segments.\n\nMicro-Segmentation: Network traffic is segmented at the application layer using policy-as-code. Policies are defined in YAML and version-controlled. Changes are automatically tested against simulation environments before deployment. Lateral movement between segments requires explicit authorization.",
+        "metadata": {
+            "title": "Product Spec — ACME Shield Security Platform",
+            "source": "spec_shield.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Threat Detection: Real-time analysis of network flows, API calls, and user behavior using ML-based anomaly detection. The detection engine processes 50,000 events per second per node. Alert fatigue is reduced through automated correlation — related alerts are grouped into incidents with confidence scores.",
+        "context": "ACME Shield — Product Specification Document v2.1  \nCore Features → Threat Detection: describes the platform’s real‑time analysis of network flows, API calls, and user behavior using ML‑based anomaly detection, the engine’s capacity to process 50,000 events per second per node, and the automated correlation that groups related alerts into incidents with confidence scores.",
+        "retrieval_text": "ACME Shield — Product Specification Document v2.1  \nCore Features → Threat Detection: describes the platform’s real‑time analysis of network flows, API calls, and user behavior using ML‑based anomaly detection, the engine’s capacity to process 50,000 events per second per node, and the automated correlation that groups related alerts into incidents with confidence scores.\n\nThreat Detection: Real-time analysis of network flows, API calls, and user behavior using ML-based anomaly detection. The detection engine processes 50,000 events per second per node. Alert fatigue is reduced through automated correlation — related alerts are grouped into incidents with confidence scores.",
+        "metadata": {
+            "title": "Product Spec — ACME Shield Security Platform",
+            "source": "spec_shield.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Compliance and Certifications\nACME Shield has achieved: FedRAMP Moderate authorization, SOC 2 Type II compliance, ISO 27001 certification, and HIPAA readiness. The platform supports automated compliance reporting for PCI-DSS, GDPR, and CCPA requirements. Audit logs are tamper-proof and retained for 7 years.",
+        "context": "From the ACME Shield Product Specification Document v2.1, this chunk is the “Compliance and Certifications” section. It lists the platform’s security certifications—FedRAMP Moderate, SOC 2 Type II, ISO 27001, and HIPAA readiness—and notes automated compliance reporting for PCI‑DSS, GDPR, and CCPA. It also states that audit logs are tamper‑proof and retained for seven years.",
+        "retrieval_text": "From the ACME Shield Product Specification Document v2.1, this chunk is the “Compliance and Certifications” section. It lists the platform’s security certifications—FedRAMP Moderate, SOC 2 Type II, ISO 27001, and HIPAA readiness—and notes automated compliance reporting for PCI‑DSS, GDPR, and CCPA. It also states that audit logs are tamper‑proof and retained for seven years.\n\nCompliance and Certifications\nACME Shield has achieved: FedRAMP Moderate authorization, SOC 2 Type II compliance, ISO 27001 certification, and HIPAA readiness. The platform supports automated compliance reporting for PCI-DSS, GDPR, and CCPA requirements. Audit logs are tamper-proof and retained for 7 years.",
+        "metadata": {
+            "title": "Product Spec — ACME Shield Security Platform",
+            "source": "spec_shield.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Deployment Architecture\nACME Shield deploys as a Kubernetes operator in the customer's environment. The control plane runs in ACME's cloud; the data plane runs locally. No customer data leaves the customer's environment — only anonymized telemetry is sent to the control plane for ML model updates. Initial deployment takes approximately 4 hours with the guided setup wizard.",
+        "context": "Deployment Architecture section of the ACME Shield — Product Specification Document v2.1, describing the Kubernetes‑operator deployment model, control plane in ACME’s cloud, local data plane, no customer data leaving the environment, anonymized telemetry for ML updates, and a ~4‑hour guided setup wizard.",
+        "retrieval_text": "Deployment Architecture section of the ACME Shield — Product Specification Document v2.1, describing the Kubernetes‑operator deployment model, control plane in ACME’s cloud, local data plane, no customer data leaving the environment, anonymized telemetry for ML updates, and a ~4‑hour guided setup wizard.\n\nDeployment Architecture\nACME Shield deploys as a Kubernetes operator in the customer's environment. The control plane runs in ACME's cloud; the data plane runs locally. No customer data leaves the customer's environment — only anonymized telemetry is sent to the control plane for ML model updates. Initial deployment takes approximately 4 hours with the guided setup wizard.",
+        "metadata": {
+            "title": "Product Spec — ACME Shield Security Platform",
+            "source": "spec_shield.pdf",
+            "chunk_index": 5,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Incident Management Runbook — Engineering Wiki",
+        "context": "Document: Incident Management Runbook — Engineering Wiki.  \nTopic: Overview of incident management procedures for the engineering team.",
+        "retrieval_text": "Document: Incident Management Runbook — Engineering Wiki.  \nTopic: Overview of incident management procedures for the engineering team.\n\nIncident Management Runbook — Engineering Wiki",
+        "metadata": {
+            "title": "Engineering Wiki — Incident Management Runbook",
+            "source": "wiki_incidents.pdf",
+            "chunk_index": 0,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Severity Classification\nP0 (Critical): Complete service outage affecting all users. Revenue impact > $100K/hour. Target response: 5 minutes. Target resolution: 1 hour.\nP1 (Major): Significant degradation affecting >25% of users. Revenue impact > $10K/hour. Target response: 15 minutes. Target resolution: 4 hours.\nP2 (Minor): Limited impact affecting <25% of users or non-critical functionality. Target response: 1 hour. Target resolution: 24 hours.",
+        "context": "Incident Management Runbook — Engineering Wiki  \nSeverity Classification section: defines P0, P1, and P2 incident levels, their impact thresholds (e.g., revenue >$100K/hour for P0), and target response/resolution times.",
+        "retrieval_text": "Incident Management Runbook — Engineering Wiki  \nSeverity Classification section: defines P0, P1, and P2 incident levels, their impact thresholds (e.g., revenue >$100K/hour for P0), and target response/resolution times.\n\nSeverity Classification\nP0 (Critical): Complete service outage affecting all users. Revenue impact > $100K/hour. Target response: 5 minutes. Target resolution: 1 hour.\nP1 (Major): Significant degradation affecting >25% of users. Revenue impact > $10K/hour. Target response: 15 minutes. Target resolution: 4 hours.\nP2 (Minor): Limited impact affecting <25% of users or non-critical functionality. Target response: 1 hour. Target resolution: 24 hours.",
+        "metadata": {
+            "title": "Engineering Wiki — Incident Management Runbook",
+            "source": "wiki_incidents.pdf",
+            "chunk_index": 1,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "P3 (Low): Cosmetic issues, minor bugs, or improvement requests. Target resolution: 1 sprint.",
+        "context": "Document: Incident Management Runbook — Engineering Wiki  \nTopic: Severity Classification – P3 (Low) incidents, describing cosmetic issues, minor bugs, or improvement requests with a target resolution of 1 sprint.",
+        "retrieval_text": "Document: Incident Management Runbook — Engineering Wiki  \nTopic: Severity Classification – P3 (Low) incidents, describing cosmetic issues, minor bugs, or improvement requests with a target resolution of 1 sprint.\n\nP3 (Low): Cosmetic issues, minor bugs, or improvement requests. Target resolution: 1 sprint.",
+        "metadata": {
+            "title": "Engineering Wiki — Incident Management Runbook",
+            "source": "wiki_incidents.pdf",
+            "chunk_index": 2,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "On-Call Rotation\nEach team maintains a primary and secondary on-call rotation using PagerDuty. On-call shifts are 1 week, Monday to Monday. The primary on-call must acknowledge pages within 5 minutes. If unacknowledged, the page escalates to the secondary on-call, then to the Engineering Manager. On-call engineers receive a $500/week stipend and compensatory time off.",
+        "context": "Incident Management Runbook — Engineering Wiki.  \nThis chunk explains the On‑Call Rotation policy: each team uses PagerDuty with primary and secondary on‑call engineers, 1‑week shifts from Monday to Monday, a 5‑minute acknowledgement window, escalation to the secondary and then Engineering Manager if unacknowledged, and a $500 per week stipend plus compensatory time off for on‑call engineers.",
+        "retrieval_text": "Incident Management Runbook — Engineering Wiki.  \nThis chunk explains the On‑Call Rotation policy: each team uses PagerDuty with primary and secondary on‑call engineers, 1‑week shifts from Monday to Monday, a 5‑minute acknowledgement window, escalation to the secondary and then Engineering Manager if unacknowledged, and a $500 per week stipend plus compensatory time off for on‑call engineers.\n\nOn-Call Rotation\nEach team maintains a primary and secondary on-call rotation using PagerDuty. On-call shifts are 1 week, Monday to Monday. The primary on-call must acknowledge pages within 5 minutes. If unacknowledged, the page escalates to the secondary on-call, then to the Engineering Manager. On-call engineers receive a $500/week stipend and compensatory time off.",
+        "metadata": {
+            "title": "Engineering Wiki — Incident Management Runbook",
+            "source": "wiki_incidents.pdf",
+            "chunk_index": 3,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Incident Communication\nP0/P1 incidents require a dedicated Slack channel named #inc-YYYYMMDD-description. The Incident Commander (IC) posts status updates every 15 minutes for P0 and every 30 minutes for P1. Customer-facing incidents require coordination with the Customer Support team who manage external communications through StatusPage. The VP of Engineering is notified automatically for all P0 incidents.",
+        "context": "Incident Management Runbook — Engineering Wiki  \nSection: Incident Communication  \nTopic: Procedures for communicating P0/P1 incidents, including Slack channel creation, update cadence, coordination with Customer Support and StatusPage, and automatic notification of the VP of Engineering.",
+        "retrieval_text": "Incident Management Runbook — Engineering Wiki  \nSection: Incident Communication  \nTopic: Procedures for communicating P0/P1 incidents, including Slack channel creation, update cadence, coordination with Customer Support and StatusPage, and automatic notification of the VP of Engineering.\n\nIncident Communication\nP0/P1 incidents require a dedicated Slack channel named #inc-YYYYMMDD-description. The Incident Commander (IC) posts status updates every 15 minutes for P0 and every 30 minutes for P1. Customer-facing incidents require coordination with the Customer Support team who manage external communications through StatusPage. The VP of Engineering is notified automatically for all P0 incidents.",
+        "metadata": {
+            "title": "Engineering Wiki — Incident Management Runbook",
+            "source": "wiki_incidents.pdf",
+            "chunk_index": 4,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "War Room Protocol\nP0 incidents automatically create a Zoom bridge. The IC assigns roles: IC (coordinates response), Tech Lead (drives investigation), Communications Lead (manages stakeholder updates), and Scribe (documents timeline). Decisions are made by the IC with input from the Tech Lead. Disagreements are escalated to the VP of Engineering.",
+        "context": "Incident Management Runbook — Engineering Wiki, War Room Protocol section. Discusses automatic Zoom bridge creation for P0 incidents and role assignments (IC, Tech Lead, Communications Lead, Scribe) with decision‑making and escalation to the VP of Engineering.",
+        "retrieval_text": "Incident Management Runbook — Engineering Wiki, War Room Protocol section. Discusses automatic Zoom bridge creation for P0 incidents and role assignments (IC, Tech Lead, Communications Lead, Scribe) with decision‑making and escalation to the VP of Engineering.\n\nWar Room Protocol\nP0 incidents automatically create a Zoom bridge. The IC assigns roles: IC (coordinates response), Tech Lead (drives investigation), Communications Lead (manages stakeholder updates), and Scribe (documents timeline). Decisions are made by the IC with input from the Tech Lead. Disagreements are escalated to the VP of Engineering.",
+        "metadata": {
+            "title": "Engineering Wiki — Incident Management Runbook",
+            "source": "wiki_incidents.pdf",
+            "chunk_index": 5,
+            "strategy": "recursive"
+        }
+    },
+    {
+        "text": "Post-Mortem Process\nAll P0/P1 incidents require a written post-mortem within 48 hours. The post-mortem template includes: incident summary, timeline of events, impact assessment (users affected, duration, revenue impact), root cause analysis (using the 5 Whys method), contributing factors, action items with owners and deadlines, and lessons learned. Post-mortems are presented in the weekly engineering all-hands meeting.",
+        "context": "Incident Management Runbook — Engineering Wiki  \nPost‑Mortem Process section: outlines that all P0/P1 incidents must have a written post‑mortem within 48 hours, detailing summary, timeline, impact assessment (users, duration, revenue), root cause analysis via the 5 Whys, contributing factors, action items with owners/deadlines, and lessons learned. Post‑mortems are presented at the weekly engineering all‑hands meeting.",
+        "retrieval_text": "Incident Management Runbook — Engineering Wiki  \nPost‑Mortem Process section: outlines that all P0/P1 incidents must have a written post‑mortem within 48 hours, detailing summary, timeline, impact assessment (users, duration, revenue), root cause analysis via the 5 Whys, contributing factors, action items with owners/deadlines, and lessons learned. Post‑mortems are presented at the weekly engineering all‑hands meeting.\n\nPost-Mortem Process\nAll P0/P1 incidents require a written post-mortem within 48 hours. The post-mortem template includes: incident summary, timeline of events, impact assessment (users affected, duration, revenue impact), root cause analysis (using the 5 Whys method), contributing factors, action items with owners and deadlines, and lessons learned. Post-mortems are presented in the weekly engineering all-hands meeting.",
+        "metadata": {
+            "title": "Engineering Wiki — Incident Management Runbook",
+            "source": "wiki_incidents.pdf",
+            "chunk_index": 6,
+            "strategy": "recursive"
+        }
+    }
+]

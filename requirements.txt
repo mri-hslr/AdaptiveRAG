@@ -1,0 +1,8 @@
+groq
+python-dotenv
+pypdf
+langchain-text-splitters
+chromadb
+streamlit
+sentence-transformers
+rank-bm25
